@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T14:23:16.936660+09:00",
-  "generated_at_display": "2027-01-01 14:23 KST",
-  "as_of_display": "2027-01-01 14:23 KST 수집",
+  "generated_at": "2027-01-01T15:28:17.431413+09:00",
+  "generated_at_display": "2027-01-01 15:28 KST",
+  "as_of_display": "2027-01-01 15:28 KST 수집",
   "regions": [
     {
       "key": "ALL",
@@ -64,8 +64,8 @@
         "capital": "Seoul",
         "population": "51.5백만 명",
         "gdp": "2,539.5십억 USD",
-        "inflation": "2.8% (2026.10)",
-        "unemployment": "2.5% (2026.10)",
+        "inflation": "2.9% (2026.12)",
+        "unemployment": "2.6% (2026.11)",
         "min_wage": {
           "display": "10,320원 / 시간",
           "note": "2026년 기준"
@@ -95,6 +95,16 @@
       },
       "headlines": [
         {
+          "title": "국힘, 신년인사회 없는 새해 맞이…오세훈 “장동혁, 포용력 발휘해달라”",
+          "source": "한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFMzNTTjdGZG1wejQ4cFZqZXJQSl9BdEdhVnBjOHdhdDR0cU1SWG1FSUpyODc4VXk4Umg0cVpkbEM5dG5RRzJUVHBmdU5wQTZOTDZPNzg3bXpHRUlLaXpZSk1jQzd2TEVOT3ZUMGdnU1g2ejRh?oc=5",
+          "summary": "",
+          "published": "2027-01-01",
+          "lang": "ko",
+          "translated": false,
+          "original_title": ""
+        },
+        {
           "title": "이 대통령 \"함께 도약하는 K-성장 시대로…이제 민생 역전의 시간\"",
           "source": "대한민국 정책브리핑",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdy1iaFNDVEFkTV9QUDlOQ1Vla0MyNGNzQW40LWdnOGthZ1ZtbEFhSWFtd1A4QmwzX2ZsWEx2VjQwTlJTMXZ1MU9na1E1cGJELU1ORmY4Zy1fVkVfVmJJSlRRaXhFcjVoUlA1Z0w4VDJsZWl5clh6Y3J4UUprV2V0YXVrNGptSzRHdDVsUg?oc=5",
@@ -105,19 +115,9 @@
           "original_title": ""
         },
         {
-          "title": "“조희대 탄핵소추 철회하라” 2차 총궐기 예고 대학생들 요구에···전용기 “헌재 결정으로 결론 내려져야”",
-          "source": "경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13ZFNNblFQMWhMSXhOTGJJVE5lQ2k2YXcxalZiVVlqRVhoQ3p2M3oydnpqdVZLM0ZiYjJfN0hxdGNtQlBFRUpUMHBOS2VYZkduVDAtNXNvZWtGQdIBX0FVX3lxTE9mTUw5OEc3TDRaSnp1dDhGSVk1ellMN2pNRVhKU0FkRTlQTlVHWGJ0eV9GMWt5NFBsZmlRcDNXZEtoalpSN0w0TlRMOUhudGQzOWVLNGdOWVJxa3c2enlj?oc=5",
-          "summary": "",
-          "published": "2027-01-01",
-          "lang": "ko",
-          "translated": false,
-          "original_title": ""
-        },
-        {
-          "title": "김민석 '민생'·장동혁 '법치'...새해 첫날부터 엇갈린 여야",
-          "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52VEwwVnVBRXRNbzF3QUhCQ19TbHFNcXpuazI1MlZXSzFYUzVEVlowM3dCYUhLNGhqblZkcktNUWl4bXZrbmNpLTQyZmFnZjQtclZ0dkZWMVctZ1N1anc?oc=5",
+          "title": "김민석 새해 첫 행사에 친청계 불참…金 “탄핵으로 헌정 세울 것”",
+          "source": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VaV9YS20zV3lTODFYX1lySk9Pd0xTcXExeC1TbkhpU0huUXlHaUdQc3hzTFlRTVdJZzRHVDBZWWdOUl93SWtyZHBpbGY4WWxyNTdhZDlCTE4tWnRuN19HNjRaMmdzSmVWZThxa2Vod2VqLUgwSGtB0gFmQVVfeXFMTkp3ck1wZ2UtNTcyaTJUSlJ2WkRsZjZ6Y0hMZkwycEhvcnF2bUptSmJqZFF6MDVuVzVqRk4xd2xKZ0loZjF1V2Z5ZXdmMlY0SFFCcmFFaEZqRkVGbjBHMF9KUEh1Z2hR?oc=5",
           "summary": "",
           "published": "2027-01-01",
           "lang": "ko",
@@ -243,8 +243,8 @@
         "capital": "Washington, D.C.",
         "population": "343.7백만 명",
         "gdp": "34,441.6십억 USD",
-        "inflation": "3.7% (2026.09)",
-        "unemployment": "4.1% (2026.10)",
+        "inflation": "3.7% (2026.11)",
+        "unemployment": "4.0% (2026.11)",
         "min_wage": "USD 1,257 / 월급 (2026-07-01 시행)",
         "min_wage_note": "",
         "sites": [
@@ -296,16 +296,6 @@
       },
       "headlines": [
         {
-          "title": "미국이 캐나다산 자동차와 자동차 부품에 대한 관세를 35%로 인상했다.",
-          "source": "NPR",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmYzRm96R1V1QmpJaEQ1ZlNxSTJlbUhueEdtVjdQRS01cnZMaE9JYW9WY3UyWmJfZGkwcWo3LWtWX0JyLWFKNktmOGt4LU02SnZfWG9KNmVZSXBfYWVJa2RwdURFa1JLSTh4RFVrQ1JVQjctYWEwVmw5czdGQ3RwYWl6bmQ?oc=5",
-          "summary": "",
-          "published": "2027-01-01",
-          "lang": "en",
-          "translated": true,
-          "original_title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%"
-        },
-        {
           "title": "미국, 캐나다 자동차 관세 25%에서 35%로 인상",
           "source": "Al Jazeera",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONnhCZkFuaFE1M3BsT3dXRXpYdmE4N3BHZ0gtbklQbTdTb0UzOGo1VE1LeEs0bDA1TFl4V0dubXNwRXk5eDhLbjNFYmtienpHdF83SXYzaE9saDB5Nmp0NWQ4VEdiYmk0aEhqVjFvQXBZYWcxMHd5NFN0ZDUzaWFOcUNJZ3o2MnFjT1k5WXBjaUpuYmQyYW5RM3dnSV9idw?oc=5",
@@ -314,6 +304,16 @@
           "lang": "en",
           "translated": true,
           "original_title": "US raises tariffs on Canadian autos from 25 to 35 percent"
+        },
+        {
+          "title": "미국이 캐나다산 자동차와 자동차 부품에 대한 관세를 35%로 인상했다.",
+          "source": "NPR",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmYzRm96R1V1QmpJaEQ1ZlNxSTJlbUhueEdtVjdQRS01cnZMaE9JYW9WY3UyWmJfZGkwcWo3LWtWX0JyLWFKNktmOGt4LU02SnZfWG9KNmVZSXBfYWVJa2RwdURFa1JLSTh4RFVrQ1JVQjctYWEwVmw5czdGQ3RwYWl6bmQ?oc=5",
+          "summary": "",
+          "published": "2027-01-01",
+          "lang": "en",
+          "translated": true,
+          "original_title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%"
         },
         {
           "title": "미국 달러 - MORPHO(USD - MORPHO) 가격 차트",
@@ -363,14 +363,14 @@
               "published": "2026-12-31"
             },
             {
-              "title": "“미국 캘리포니아, 전기차 보급으로 공기가 깨끗해졌다.”",
+              "title": "트럼프, 중국산 자동차 판매 금지법 서명…미국 시장 진입 장벽 높아져",
               "desc": "",
-              "source": "다나와 자동차",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSOU5DNW9PNXV6aHJSY0pvd01uQ2VWYWdnbWdKLUhPNlFYMzRQTnNaN2lfdWhuRVg5S1pVbHd2SmZjNFUwVGwtdmhvMnJ1UkZOcUpmaUxQQkpYY0RsUVE?oc=5",
+              "source": "파이낸스투데이",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIUUxNR0NCZThHcUU2eHp1WlhaUHBIcXRBZ3F3MDZzSTRvaDExOFlmMUlEZEJpOE1pS2xnT2M3bEZMRnhXUmRFRE5udDVtQnNoZHhDTFhUVW40VlU4M3N2aldvWS1nQ09EbjZxWA?oc=5",
               "lang": "ko",
               "translated": false,
               "original_title": "",
-              "published": "2026-12-30"
+              "published": "2027-01-01"
             }
           ]
         },
@@ -497,14 +497,14 @@
       },
       "headlines": [
         {
-          "title": "독일 중도좌파 SPD는 생존을 위해 싸우고 있다",
+          "title": "지친 유권자, 약해진 프랑스, 예측할 수 없는 미국: 독일이 외교 정책 위기를 헤쳐나가는 방법",
           "source": "DW.com",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1VydWdoVFB5T0h0ZFpXUFd5QVR3eThEVXFuZnVRV2lReDBPYmxzY1JRSXJ4TEtSaEJYRjFrTWl5Ukp1X2RSZ3Fqajh6YUNzb2F1eTIxaFV5Qms1TjhJZ2ZSaUxEM1h3b1ZJMHdKR2JMOGg5TlpKV0lEcEZobTNLd1BoUC1HM3BGbEk40gGLAUFVX3lxTFBjMVhWbDBSQ1V1eV9TWkFHMUdZYUwzVG1Fb2ZkUWw3eXBEZGlDTmtjZUJLUXl3MmNUWnlzOVdyWHpTanVXTmNZelRGZW1NbFdsVUljOV9CNldMb1RGSDhDSi1OczdVSlN4U3hvY0IyWmxPRWQySGZRZ2lwZTJaREhkSi1heWNSNW1IUWc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTmJ5aXpGVzAwa3VmU0xBU0dBdmxCUWNrdzJsOXM3d2I5RFhhbWJrZXhIMF9meTlELWRlWWQ2TDJ6SDduUXpqOVlGaHFNVlh1cXRrTm9NQ21ONWlRTzJwWU9fdkdfaU5DWU8zbFdtdFpWNDl1U0FsakdZRnc5VUpMd0FMSkp6TVE4VXp3SHhjMzQ2R2dx0gGUAUFVX3lxTE1UX1NqSzZJZjdzTXdaekxmWDdiYmxGSlVocVdyS2dEWDlXM0Z4WVRkaWZZZUdTWGU4TWczWDl4Y2U1QktROUZBZnhjVFVDZEtoSG9TRHJDYl84UXRXZGJLWngwTE9maU9BV2xROVlmR0pBVEJ4QXFpZDE1WlpTdHd3Zkw5NzZNcXBRYloyR2lESjhROWU?oc=5",
           "summary": "",
           "published": "2027-01-01",
           "lang": "en",
           "translated": true,
-          "original_title": "Germany's center-left SPD is fighting for survival"
+          "original_title": "Weary voters, a weakened France, an unpredictable US: How Germany is navigating its foreign policy crisis"
         },
         {
           "title": "“농담이 아니다” – 푸틴 대통령, 독일에게 노드 스트림을 통해 러시아 가스 재구매 결정 촉구",
@@ -564,14 +564,14 @@
               "published": "2026-12-30"
             },
             {
-              "title": "독일, 전기차 할인 폭 축소로 내연기관차와 가격 폭 확대",
+              "title": "중국차 타다가 유튜버 '울컥'‥독일차 위기",
               "desc": "",
-              "source": "다나와 자동차",
-              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5RcUU5VEFvTzZ0azdESDZNYVZEOER1WGtwcFNLdEEyTy1XRFFRSE5XVGtYSzNiR1B1RjR1cjMzTUw4OWg3aW1mSzRUSlk?oc=5",
+              "source": "MBC 뉴스",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UOEV3MlJTTjZIRzNJeDJsT3JaaHQ5WGxxWDhiSFExSnY5aTlTMFA5LUJKeVFzX2tsbWZQNVJuN2tYM3Bjbjlwem5xRWFzQWlPak1PWjV2NDlfc1l4bkFfSTRSbmw1ZTY1V09WaXZzeS1RZGVDSkxaWjhOY9IBe0FVX3lxTE5ZOUxQWE95MkFmQmc1NWtRRUg3SWRkWTZWY0taYUlqOGtvS1EzdDl3WENhRmJDSFlRcWtqSGxqLW92RlQ5SnhyVTgyRHFOaVR6QlFXQ2VNYlF1R000NEtUSUNqcXl3Wk5IaW9uVjdId29pZ1dob3Z5WjVWNA?oc=5",
               "lang": "ko",
               "translated": false,
               "original_title": "",
-              "published": "2026-12-31"
+              "published": "2026-12-23"
             }
           ]
         },
@@ -651,8 +651,8 @@
         "capital": "Beijing",
         "population": "1,398.5백만 명",
         "gdp": "22,939.1십억 USD",
-        "inflation": "0.7% (2026.10)",
-        "unemployment": "5.1% (2026.10)",
+        "inflation": "0.6% (2026.11)",
+        "unemployment": "5.1% (2026.11)",
         "min_wage": {
           "display": "약 25위안 / 시간",
           "note": "지역별 상이(참고치), 상하이 등 대도시 기준"
@@ -710,14 +710,14 @@
       },
       "headlines": [
         {
-          "title": "미국과 캐나다의 무역 분쟁에서 뜻밖의 승자: 중국",
-          "source": "WSJ",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzVmhHOWtxMWx2ZXlzaFhzeFcxOVI0eVh1RGlTY2U1dzVRaEx6bjhPSnBEMDhSZzUzTENvVVNsWFdtWXRYbTFZQktZdGkxT1ZOMThFUWt0N2NMd3pIMVdEMExLUVA5ODdhTlFLYjJsUWVKQVlB?oc=5",
+          "title": "시 주석은 중국이 올해 주요 경제 목표를 달성했으며 약 4.6%의 성장을 기대한다고 밝혔습니다.",
+          "source": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw?oc=5",
           "summary": "",
-          "published": "2027-01-01",
+          "published": "2026-12-31",
           "lang": "en",
           "translated": true,
-          "original_title": "America’s Fight With Canada Has a Surprise Winner: China"
+          "original_title": "Xi says China attains year's major economic goals, expects growth of about 4.6%"
         },
         {
           "title": "'되돌리기 더 어렵다': 미국의 중국산 자동차 금지가 자동차 산업에 미치는 영향",
@@ -730,14 +730,14 @@
           "original_title": "‘Harder to reverse’: what the US ban on Chinese cars means for the auto industry"
         },
         {
-          "title": "Zhu Tian: 중국의 경제 문제는 완전히 해결 가능",
-          "source": "The East is Read",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaLVRMMHhZTF9aUzlkdzk0NkN2RkxCUk1Ka2JEbXlRUTdCNlZLN3pwTUo1Zy12ZmlNbDNhWHEzYUN0dzBwZVhWNzh6UkVfSnVkVmhQZkhGLXNwbk1Ha3dFQmFYUllfcWR4LWUycWExWQ?oc=5",
+          "title": "트럼프는 대만을 중국과 동일시했다. 이는 미중 정책의 변화를 의미하는 것인가?",
+          "source": "WBUR",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtaUVNbjhTSXZSNnhJQjhZTVFaMU9oOTdZaW83NTJ1ZWhrRHdXLVZtak84UW91S2VyZXdEM1FSa0dSUVVfZFdGTkZ2SWRwNlozOHUzdkF2MkxMWnRLN3FLLUpzdjFRSkplbjRodFpB?oc=5",
           "summary": "",
           "published": "2027-01-01",
           "lang": "en",
           "translated": true,
-          "original_title": "Zhu Tian: China’s economic problems are entirely fixable"
+          "original_title": "Trump equated Taiwan with China. Does that signal a change in U.S.-China policy?"
         }
       ],
       "hr_trends": [
@@ -856,7 +856,7 @@
         "capital": "Budapest",
         "population": "9.5백만 명",
         "gdp": "278.3십억 USD",
-        "inflation": "2.0% (2026.10)",
+        "inflation": "2.2% (2026.11)",
         "unemployment": "4.4% (2026.10)",
         "min_wage": "HUF 322,800 / 월급 (2026-07-01 시행)",
         "min_wage_note": "",
@@ -965,6 +965,16 @@
               "published": "2026-12-19"
             },
             {
+              "title": "한국타이어, 헝가리 진출기업 CSR 활동 시상식 대상 수상",
+              "desc": "",
+              "source": "다나와 자동차",
+              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tOEthcEpqc2dXMlp3dzAyNVdmLWxHTUp5S0ZaX3pDOFZNZGloTlJtTUNqc0pHNVpXRnhnWDNMR2RvU0ZMZUk1bWxiWUM?oc=5",
+              "lang": "ko",
+              "translated": false,
+              "original_title": "",
+              "published": "2026-12-31"
+            },
+            {
               "title": "CATL, 헝가리 데브레첸 모듈 조립 라인 가동… 유럽 공략 핵심 기지 본격화",
               "desc": "",
               "source": "다나와 자동차",
@@ -973,16 +983,6 @@
               "translated": false,
               "original_title": "",
               "published": "2026-12-27"
-            },
-            {
-              "title": "BYD, 헝가리에 유럽 본사 설립 및 전기차 공장 건설… 400억 엔 투자",
-              "desc": "",
-              "source": "다나와 자동차",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wOEk1Nk16RW9yRXVFQ1RqcUdSV2ZvRE4weWlkQkY4OHhZUHllYWFoeDNWX3p2SWJTbWlZeGJTT1YtNE1CS19qaC1wYmMxaDhBdFhMNXRxa0dEQU83cTJR?oc=5",
-              "lang": "ko",
-              "translated": false,
-              "original_title": "",
-              "published": "2026-12-31"
             }
           ]
         },
@@ -991,6 +991,16 @@
           "tag": "노동법·HR·임금",
           "tag_class": "bg-indigo-100 text-indigo-700",
           "items": [
+            {
+              "title": "또 불거진 강제 노동... BYD, 헝가리 공장 '유럽 진출 전략 급제동'",
+              "desc": "",
+              "source": "다나와 자동차",
+              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1dlFhSEozdzIwLU4tSURFX1FOZm9nZXFORHptVUZzbHZrS0JpcFlQSW1aeFlkVkk5bWwwczZSdjVKMVNvQ2o3VjNCbk4?oc=5",
+              "lang": "ko",
+              "translated": false,
+              "original_title": "",
+              "published": "2026-12-31"
+            },
             {
               "title": "삼성SDI 헝가리 공장 감전 사고 4년…피해자가 한국인 감독자 추적",
               "desc": "",
@@ -1012,24 +1022,14 @@
               "published": "2026-12-25"
             },
             {
-              "title": "헝가리 배터리협회장, 보조금 분쟁 경고...삼성SDI·SK온 등 한국계 투자 촉각",
+              "title": "BYD, 헝가리에 유럽 본사 설립 및 전기차 공장 건설… 400억 엔 투자",
               "desc": "",
-              "source": "글로벌이코노믹",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMG1IV0VaU0RCSF9qR25LY2F6c25PQUtkdjI2OF9aNURpeVNfc1hsMXlsRndLbm9EaGNXSFd0UXNJTGFhTmhja1FkWHB6TlBYanZzaDJfdlRiZk1jT28yRlI1cHhPQVNOUEdDdHNFMlFaNEdVNWlPdk9GNVVVMXdia1J3?oc=5",
+              "source": "다나와 자동차",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wOEk1Nk16RW9yRXVFQ1RqcUdSV2ZvRE4weWlkQkY4OHhZUHllYWFoeDNWX3p2SWJTbWlZeGJTT1YtNE1CS19qaC1wYmMxaDhBdFhMNXRxa0dEQU83cTJR?oc=5",
               "lang": "ko",
               "translated": false,
               "original_title": "",
               "published": "2026-12-31"
-            },
-            {
-              "title": "헝가리 민주주의로 돌아가는 길",
-              "desc": "",
-              "source": "Atlantic Council",
-              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjFhUGNCN3lLMWFHSlJPZGxGTXMwbDVQRE5DQmRWcGx5bzV1akcyeGJDbGlxOXBnVXJmbVN3aHowd0ZWNVlITDBiODdaVEdDSFhJajU4OVVSTUNMY3dPbHNsRVVrMnpVaEpINGNiaWpQaE9xTHNQSVpOOUJ2bHBDYnp0SXhRWS1pLVZ1THJMNU1yaHlZa1l3dUplbmhXOXRvR0M5aVpR?oc=5",
-              "lang": "en",
-              "translated": true,
-              "original_title": "The road back to democracy in Hungary",
-              "published": "2026-12-22"
             }
           ]
         }
@@ -1254,7 +1254,7 @@
         "population": "18.2백만 명",
         "gdp": "1,479.9십억 USD",
         "inflation": "3.4% (2026.11)",
-        "unemployment": "4.0% (2026.10)",
+        "unemployment": "4.2% (2026.11)",
         "min_wage": "EUR 2,338 / 월급 (2026-07-01 시행)",
         "min_wage_note": "",
         "sites": [
@@ -1341,14 +1341,14 @@
           "tag_class": "bg-rose-100 text-rose-700",
           "items": [
             {
-              "title": "테슬라 FSD, 유럽 최초 네덜란드 승인",
+              "title": "기아 EV3, 네덜란드 1분기 ‘가장 많이 팔린 전기차’",
               "desc": "",
               "source": "다나와 자동차",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pRXdCYXY2NU9JdFZ6eEI1R3dmZXJlU1FiejlzQmZTb2kzR2hCVTExMkd5QTdYMEpMREJwajlnQ2tIUnRVb3BYTWtMYnJidnZhcjZ4NFk1T0JNVDJWVkE?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80VXdkc1lfWWxOQ09Vek1LdEF4cmxPTFEzNjlvVGpoZTBYX3hUVEdlT25vRGFnZ25aeGZDNEpIcTNqZzdnRVJJNWh2VTY?oc=5",
               "lang": "ko",
               "translated": false,
               "original_title": "",
-              "published": "2026-12-30"
+              "published": "2026-12-31"
             },
             {
               "title": "[자동차 인사이드] 기아 EV2, 네덜란드 올해의 차로 선정돼...프랑스 르노4 제치고 유럽 소형 EV 돌풍",
@@ -1361,6 +1361,16 @@
               "published": "2026-12-28"
             },
             {
+              "title": "테슬라 FSD, 유럽 최초 네덜란드 승인",
+              "desc": "",
+              "source": "다나와 자동차",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pRXdCYXY2NU9JdFZ6eEI1R3dmZXJlU1FiejlzQmZTb2kzR2hCVTExMkd5QTdYMEpMREJwajlnQ2tIUnRVb3BYTWtMYnJidnZhcjZ4NFk1T0JNVDJWVkE?oc=5",
+              "lang": "ko",
+              "translated": false,
+              "original_title": "",
+              "published": "2026-12-30"
+            },
+            {
               "title": "현대차·기아, 네덜란드서 바텐폴과 V2G 양방향 충전 시범 사업 돌입",
               "desc": "",
               "source": "다나와 자동차",
@@ -1369,16 +1379,6 @@
               "translated": false,
               "original_title": "",
               "published": "2026-12-30"
-            },
-            {
-              "title": "유럽연합과 네덜란드는 최근 무역 분쟁에서 미국의 새로운 칩 제한을 철회했습니다.",
-              "desc": "",
-              "source": "Idaho State Journal",
-              "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVmxjYmQ3MmdjLTkxNVlRR2ptYVBkUXZ4Y2Zld1ZBMkR2ek4xQ1RDSDd3ZGtKSE95MWh1bXJRbUVwcVhleV9GeV9GYXlCUjZsODBSS2Q3QkF3NzkzMTVMdDg4R1lRblhXbUthY2VhbXJBN21qV25XTVFQNGRETUExZWhOY0gtblhyYW02a0xmX05BSGUzMUZoUmhnX19ta0l2Y0pkSC1BUmZwMEtLci1MZ1RFSWJ4M2lTR19qbjNSQmpxMWVzNTcycEcwdGNERXRwajB0M1ZRRTBLSGI0emdsdVQzR3VDV1pxZjNkRE9UaUV0NTBzOUVqOGlkb1lIdENKblJLckdUVkM?oc=5",
-              "lang": "en",
-              "translated": true,
-              "original_title": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
-              "published": "2026-12-23"
             }
           ]
         },
@@ -1418,14 +1418,14 @@
               "published": "2026-12-29"
             },
             {
-              "title": "2027년 고용법: 네덜란드 고용주의 앞날은 어떻게 될까요?",
+              "title": "유럽연합과 네덜란드는 최근 무역 분쟁에서 미국의 새로운 칩 제한을 철회했습니다.",
               "desc": "",
-              "source": "Legal 500",
-              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmhaSFRLOTFKMGttN2lsQnVwSFhwVkl4T0dxeEE4cUxzTGdoOHRlZExmU184LVhzTmNmbTFJS0ZFd1VzWThYQnQxU01TQm4zUWcyR3dBZ3UzcnpRZGViWmpYb2o3X3lpcDF0Vlk0WXFSYm5MYTFMbXktVUFvT2w3ODdOSVlySXJNeUY5ODRfYnJqZTdmLTJnVVp2NFdhV1lPN0xXSE93V2x0RG9mOVNGVUJ5RXFRNC1fSldvaDRwQjFObF9lTUdGbTNwblZ3MHRLV0dhbGNn?oc=5",
+              "source": "AP News",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTk2UWtlMWJnUUR2RlRlMXY4dnFLWGVkYVlEUzNMRkdDUks1cUtwellYU1ZheXc4aFNKWGJqNHpKMkd1Mk5jc1Z6Z1VPSUdnR3l6RFJOTnF6RVFrblJfWThOVmNKLUVWaWU4SkNxUWc4TS1WTmJQX1ZRRWpiZXZXR01abDVDYXhwSnRZaXVDNUxLQ2FYT3lTRnpPWFpCcFhhYlFuREQ1NmxDamc?oc=5",
               "lang": "en",
               "translated": true,
-              "original_title": "Employment Law In 2027: What Lies Ahead For Employers In The Netherlands?",
-              "published": "2026-12-23"
+              "original_title": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
+              "published": "2026-12-22"
             }
           ]
         }
@@ -1448,8 +1448,8 @@
         "capital": "Taipei",
         "population": "23.1백만 명",
         "gdp": "1,095.2십억 USD",
-        "inflation": "2.3% (2026.10)",
-        "unemployment": "3.3% (2026.10)",
+        "inflation": "2.5% (2026.11)",
+        "unemployment": "3.3% (2026.11)",
         "min_wage": {
           "display": "NT$190 / 시간",
           "note": "월 NT$29,500, 2026년 기준"
@@ -1646,7 +1646,7 @@
         "capital": "Moscow",
         "population": "143.0백만 명",
         "gdp": "2,675.0십억 USD",
-        "inflation": "6.9% (2026.10)",
+        "inflation": "7.3% (2026.11)",
         "unemployment": "2.2% (2026.09)",
         "min_wage": {
           "display": "약 22,440루블 / 월",
@@ -1700,16 +1700,6 @@
       },
       "headlines": [
         {
-          "title": "러시아와 우크라이나, 포로 교환으로 인한 무역 휴전 위반 혐의",
-          "source": "NBC News",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlhUZGJBQ3F1MlpsbjZ1QWktNl9ZUGs1NHlwTEZmM2RNZVdzWU4yRXh4NExTMDlrOTVhQ3ViOGpHQmd5bXJfeXJuRXVZWFMyZzVELWhqSWI0bElOZTdjT3Z1WTVDbmZERWZ1SmpaWmhOMWZLMzhRYzdERWNzQ0FzREZfMmYwSmZqMUFMM19yRHNhQTJUSnBJeWlGT01VZXdMVkJ6SmZZbWtQM1dnUEJ0NFFObw?oc=5",
-          "summary": "",
-          "published": "2026-12-31",
-          "lang": "en",
-          "translated": true,
-          "original_title": "Russia and Ukraine trade ceasefire violation accusations as POWs exchanged"
-        },
-        {
           "title": "러시아와 우크라이나가 휴전을 위반했다는 비난을 주고받은 뒤 새해를 맞이했습니다.",
           "source": "Reuters",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
@@ -1718,6 +1708,16 @@
           "lang": "en",
           "translated": true,
           "original_title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce"
+        },
+        {
+          "title": "러시아와 우크라이나, 포로 교환으로 인한 무역 휴전 위반 혐의",
+          "source": "NBC News",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlhUZGJBQ3F1MlpsbjZ1QWktNl9ZUGs1NHlwTEZmM2RNZVdzWU4yRXh4NExTMDlrOTVhQ3ViOGpHQmd5bXJfeXJuRXVZWFMyZzVELWhqSWI0bElOZTdjT3Z1WTVDbmZERWZ1SmpaWmhOMWZLMzhRYzdERWNzQ0FzREZfMmYwSmZqMUFMM19yRHNhQTJUSnBJeWlGT01VZXdMVkJ6SmZZbWtQM1dnUEJ0NFFObw?oc=5",
+          "summary": "",
+          "published": "2026-12-31",
+          "lang": "en",
+          "translated": true,
+          "original_title": "Russia and Ukraine trade ceasefire violation accusations as POWs exchanged"
         },
         {
           "title": "크렘린 관련 기술은 러시아의 그림자 전쟁에서 푸틴의 비밀 무기이다",
@@ -1747,16 +1747,6 @@
               "published": "2026-12-24"
             },
             {
-              "title": "현대차, 러시아 공장 ‘바이백’ 난항… 전쟁 지속에 결정 고심",
-              "desc": "",
-              "source": "다나와 자동차",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YRG16d2ZaV1lXME9ZUUZ5REJCckxJLVNvLXdlVFBmcTRXRFpRLWtQamt6Vmc4ZjF4VE9HY3lBUTFqY1pyTEp6Vk9VaF9xck50RDloODM4VmI3NUlWdXc?oc=5",
-              "lang": "ko",
-              "translated": false,
-              "original_title": "",
-              "published": "2026-12-31"
-            },
-            {
               "title": "러시아 권위의 상징 '볼가', 서방 브랜드 공백 속 중국 '지리'로 부활",
               "desc": "",
               "source": "다나와 자동차",
@@ -1771,6 +1761,16 @@
               "desc": "",
               "source": "다나와 자동차",
               "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QZTh2VWNSU2FGajRrN2Y4b3ZvLVFuSzcwVnFHRXd2bHVfU3hoU19BelpCSW40Q3dwaGtrdXU0WVZNTWU5MXpLZ3Zrc2U?oc=5",
+              "lang": "ko",
+              "translated": false,
+              "original_title": "",
+              "published": "2026-12-28"
+            },
+            {
+              "title": "러시아의 '카마 아톰 EV' 전쟁 속 강력한 경제 제재에도 전기차 개발",
+              "desc": "",
+              "source": "다나와 자동차",
+              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa0hmMHlPRFVfYTl4Y1ZET1R1TjFKR0g0aDZiaDNrV3A4Wld2U1hvY0pVNFFrMDlEOTRWaEQ2MVBJbE50LTlhQjQ0a3V1YlUzcExWckxhbDE4T3lFM0lfcUpvNm00WS1DalBhSTFXelFzMkkxeUR0cFhSdEpRc25BcU1vLTZuc1ZVTUIwWVVIQXR0UnB5dVVUOExMR29hTXBJT2ExQzZR?oc=5",
               "lang": "ko",
               "translated": false,
               "original_title": "",
@@ -1844,8 +1844,8 @@
         "capital": "Bucharest",
         "population": "18.9백만 명",
         "gdp": "500.0십억 USD",
-        "inflation": "6.9% (2026.10)",
-        "unemployment": "6.3% (2026.09)",
+        "inflation": "6.7% (2026.11)",
+        "unemployment": "6.3% (2026.10)",
         "min_wage": "RON 4,325 / 월급 (2026-07-01 시행)",
         "min_wage_note": "",
         "sites": [
@@ -1979,6 +1979,16 @@
           "tag_class": "bg-indigo-100 text-indigo-700",
           "items": [
             {
+              "title": "“세르비아 공장 폭발-루마니아 상선 공격 러 배후” 지목 잇달아",
+              "desc": "",
+              "source": "동아일보",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RNDVrTkNESEJkTjRGMnN1VnpZWVNEb3c3RnlXRzJxUXd4Y0I2U2ZGVElrRnRLcWFlUV9nZTIwalhlRTZsWEVrQlBCdksxenFmRGdFUGRpQUhtd3A3ZzE4Z3FLX1c0U2JaNExFelJmbUYtZWvSAWZBVV95cUxNRU5yOWRfSXJjbXZlczZ5SUxsY0czRlBqTzBDdkhPWW1OenR5REM5NkZ1Z1FodGJHUl9KdU1VY1MtM2ZMNl9mMHFPb0MtS1dhd2hQR3NGZ1o0ZTVFalB4V0lSTGhRNUE?oc=5",
+              "lang": "ko",
+              "translated": false,
+              "original_title": "",
+              "published": "2026-12-21"
+            },
+            {
               "title": "불가리아와 루마니아가 유럽연합 가입 20주년을 기념했습니다.",
               "desc": "",
               "source": "Enlargement and Eastern Neighbourhood",
@@ -2007,16 +2017,6 @@
               "translated": true,
               "original_title": "Romania accuses Russia over Black Sea drone attacks on three merchant ships",
               "published": "2026-12-18"
-            },
-            {
-              "title": "루마니아 유럽 연합",
-              "desc": "",
-              "source": "The Herald Journal",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSWQ1d3R0UkE1cDVSZV9Edm5jSi1oV0FqRGVkcEJFWFRGb0NwOGc3bW9aRHRtVkY0T01BYkdKYm1aU05fSjloZXVmUjFOZUlod3pHdGd2WnQ5aVo0NlNUbUxIVFRodE8tM1ltVnh3MkRaYk1xSkFIR0hDTF81aXlMNXUwd3JobF9wdHQ2LVhnaXJvY0hhWGo4bUpYS194TVpkUGJBZVlqamprNzg?oc=5",
-              "lang": "en",
-              "translated": true,
-              "original_title": "Romania European Union",
-              "published": "2027-01-01"
             }
           ]
         }
@@ -2039,8 +2039,8 @@
         "capital": "Kuala Lumpur",
         "population": "34.6백만 명",
         "gdp": "589.8십억 USD",
-        "inflation": "1.9% (2026.10)",
-        "unemployment": "2.9% (2026.09)",
+        "inflation": "1.9% (2026.11)",
+        "unemployment": "3.0% (2026.10)",
         "min_wage": {
           "display": "RM8.72 / 시간",
           "note": "월 RM1,700 기준, 2025.2 시행"
@@ -2103,16 +2103,6 @@
           "original_title": "Malaysia’s care economy: from invisible burden to economic engine — Ahmad Ibrahim"
         },
         {
-          "title": "말레이시아 안와르, 다른 UMNO 장관 귀국으로 자히드가 내각에서 퇴임",
-          "source": "Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZGFDaFlSX2tUUWYwaHdURHZQcnBFb2F3MFlqZHI1cjRtYWJQcnMzd3cyR1dxd1RTRzJjUXQ3Q1hLaWhiVlRCbHNaOWlTQ3hlWlFYeTNIaGdZOFE1NE9zMnFmbzJlMVRoRHAwMkhVaWdHZzkxc0REeEFpajJ1QVNDTjZmRXh1OGJvRERYbzdzLWJwRWZhck1LYzFrWWRyZDB3OGxqNXl0WU5KemhESFBDTThuWQ?oc=5",
-          "summary": "",
-          "published": "2027-01-01",
-          "lang": "en",
-          "translated": true,
-          "original_title": "Malaysia’s Anwar Says Zahid Out of Cabinet as Other UMNO Ministers Return"
-        },
-        {
           "title": "말레이시아 UMNO, 정부 잔류 여부 결정 1월로 연기",
           "source": "Reuters",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmIzQUZUQlpmZ2RjYzVWQjBqUFJieUstRVhVOEpncFlMV18xODJGa0FKWklQeFdZcUdnUi02dE5pRkxfNDg0NFlQeW5qcVVkQ19RMHlSeGY1NWJiWDR6aXRDbWRvMjZPVzlISUk2RFZscklOZ1VXV2tBd253dVdVVXVTY0JMTF9BRXZadGdudnlFNjFnM1oxRmFnQTE0anBWSVlZdno5VXpfNlhMQ1YyaVdpQms?oc=5",
@@ -2121,6 +2111,16 @@
           "lang": "en",
           "translated": true,
           "original_title": "Malaysia's UMNO delays decision on remaining in government to January"
+        },
+        {
+          "title": "말레이시아 안와르, 다른 UMNO 장관 귀국으로 자히드가 내각에서 퇴임",
+          "source": "Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZGFDaFlSX2tUUWYwaHdURHZQcnBFb2F3MFlqZHI1cjRtYWJQcnMzd3cyR1dxd1RTRzJjUXQ3Q1hLaWhiVlRCbHNaOWlTQ3hlWlFYeTNIaGdZOFE1NE9zMnFmbzJlMVRoRHAwMkhVaWdHZzkxc0REeEFpajJ1QVNDTjZmRXh1OGJvRERYbzdzLWJwRWZhck1LYzFrWWRyZDB3OGxqNXl0WU5KemhESFBDTThuWQ?oc=5",
+          "summary": "",
+          "published": "2027-01-01",
+          "lang": "en",
+          "translated": true,
+          "original_title": "Malaysia’s Anwar Says Zahid Out of Cabinet as Other UMNO Ministers Return"
         }
       ],
       "hr_trends": [
@@ -2237,8 +2237,8 @@
         "capital": "Mexico City",
         "population": "135.4백만 명",
         "gdp": "2,314.5십억 USD",
-        "inflation": "3.8% (2026.10)",
-        "unemployment": "3.0% (2026.10)",
+        "inflation": "3.9% (2026.11)",
+        "unemployment": "2.8% (2026.11)",
         "min_wage": {
           "display": "약 9,583.52페소 / 월",
           "note": "일반지역 기준, 2026년, 국경지대는 더 높음"
@@ -2311,14 +2311,14 @@
           "original_title": "Mexico’s Trade with the U.S. Booms. What Does That Buy Claudia Sheinbaum?"
         },
         {
-          "title": "멕시코 주식은 거래 마감시 하락합니다. S&P/BMV IPC 0.13% 하락",
-          "source": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcDl6S0FOZ1MtRGpEM2J3QTlJU3FNSGJPUEV2MVhLUkxFLUlFZmxELUZLSzZscDhNOXBkSjNqR05pYm5LUWt2N0ZaUl9pREVpM2FPU0t3Q3kwR3pleGFjQ29nbjc1anp1YVRPZGQyZmtveEFuSzVmY2dCTnRMeFhoSzJIQVdtekhIWFpWUjBEWU16WFVvSVRRMEtNQVFQeDJONnZ5NDZJakZvc0RXMzlyVXl2bw?oc=5",
+          "title": "디지털 트윈 및 원격 측정으로 멕시코에서 OEE 이익 증대",
+          "source": "Mexico Business News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMXc5alNSVkV0aU1XekZiai0wQzlpalFZZzhjaGk1Z0VoQktaVGxMQjZZT0dVWGswS0hQX285UHJqTmVkb0Q1NERYLWgyN0pENDVVT0F1Z29zZ25zZXE3TGdrd0dlYjlrQXJPZ1BvZTNvT0p0ZFVwelRSRlh1ZENrcXZ5WW5jTm9zLXExRnRnalM3ZXhTR2JxNFFB?oc=5",
           "summary": "",
           "published": "2027-01-01",
           "lang": "en",
           "translated": true,
-          "original_title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%"
+          "original_title": "Digital Twins and Telemetry Drive OEE Gains in Mexico"
         }
       ],
       "hr_trends": [
@@ -2328,10 +2328,10 @@
           "tag_class": "bg-rose-100 text-rose-700",
           "items": [
             {
-              "title": "자이언트모터스, 멕시코 전기차 연구개발 거점 구축…中 자동차 현지화 가속",
+              "title": "아우디, 멕시코 공장 전기차 생산라인 전환…최대 10억 달러 투자 전망",
               "desc": "",
               "source": "국제통상신문",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kNlBlVHZQanZKVWVyZWY2U1dPTHkxOFJ4clRlZnVsUmoyQk9uYjh5OWhSWElRbTVPT2NKV0VWNU9LMF9KNGFBaUdWbV80czNhMmFXX0R5SkFJZFkzb3VpZHI1STJLNFU1?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51MW5namlwZ051WlpFd2V0QWJWeFZ3alIzWm1PU3VWZGFUTWpweTVhU1QtS2NkZGFfalM5dndfNXoyWi1lWkhiX3hlUmxfbjFGQ2lTNEt6OWFRWWpYNUxna05Kd1ZMWW9a?oc=5",
               "lang": "ko",
               "translated": false,
               "original_title": "",
@@ -2405,14 +2405,14 @@
               "published": "2026-12-27"
             },
             {
-              "title": "아우디, 멕시코 공장 전기차 생산라인 전환…최대 10억 달러 투자 전망",
+              "title": "기아, 멕시코 페스케리아 공장에 6억 4,900만 달러 투자",
               "desc": "",
-              "source": "국제통상신문",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51MW5namlwZ051WlpFd2V0QWJWeFZ3alIzWm1PU3VWZGFUTWpweTVhU1QtS2NkZGFfalM5dndfNXoyWi1lWkhiX3hlUmxfbjFGQ2lTNEt6OWFRWWpYNUxna05Kd1ZMWW9a?oc=5",
+              "source": "다나와 자동차",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81dkdIMVVhNzhudG5WQV9XN2ZyTjVyQUVYc0xnRlU4SmhSeTdyQlBPY0c3OTN6eTRUa05zYlRvZmpsLUtEelNhWWF0dmw4T1FZVHBURHBraTdWUURyOWdxNmpn?oc=5",
               "lang": "ko",
               "translated": false,
               "original_title": "",
-              "published": "2026-12-19"
+              "published": "2026-12-26"
             }
           ]
         }
@@ -2435,7 +2435,7 @@
         "capital": "Rabat",
         "population": "38.4백만 명",
         "gdp": "207.6십억 USD",
-        "inflation": "1.9% (2026.10)",
+        "inflation": "2.9% (2026.11)",
         "unemployment": "10.5% (2026 Q3)",
         "min_wage": {
           "display": "약 17.07디르함 / 시간",
@@ -2499,16 +2499,6 @@
           "original_title": "Morocco’s Economy Grows 4.3% in Third Quarter of 2026"
         },
         {
-          "title": "2026년 3분기 모로코 경제는 4.3% 성장",
-          "source": "Yabiladi.com",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEtSZGNaZkl3WS10U0thd2d1a2lIVDJvY2ZUYjlST29KNEVLaHVBWW5YMzBWUzRsRVhpT1pnd1B1aWNTLUhaYXA0blYtVFBQbnd3OHRneFpjX0lfMGRtN28tUGdmY3VGUUVXVkpCdVp5ckRKRDJlZW5wX1BwbjRWeld1dHZfVmJfSFI2SEZmeFFSRDcx?oc=5",
-          "summary": "",
-          "published": "2026-12-31",
-          "lang": "en",
-          "translated": true,
-          "original_title": "Morocco’s economy grows 4.3% in the third quarter of 2026"
-        },
-        {
           "title": "거래 마감시 모로코 주식이 상승합니다. 모로코 전체 주가 0.23% 상승",
           "source": "Investing.com",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYTV1Z0hLQ1pMRW5RZFV2UWlpQmVKYkVsZ19EQWxEYWF4WldlcmwwbjcwVlR0NEU5YlBoMEswTDZzd0xucV9HaG5QZ2lCZmhiSzltOVFfWE9jWjNSRzFnUUNxZnBWOUo4ZXZtdDNfelIxemxqVm9tNzRxSE85ZjRrR2VPbFIwTWJxbDN3YkJGdW55Wi0tX2ZmRzE1djEyN0dXcXpuZms2czNYb3JSQlN2eFhrbEFHakw4N2RZbW9DQjc?oc=5",
@@ -2517,6 +2507,16 @@
           "lang": "en",
           "translated": true,
           "original_title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.23%"
+        },
+        {
+          "title": "2026년 3분기 모로코 경제는 4.3% 성장",
+          "source": "Yabiladi.com",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEtSZGNaZkl3WS10U0thd2d1a2lIVDJvY2ZUYjlST29KNEVLaHVBWW5YMzBWUzRsRVhpT1pnd1B1aWNTLUhaYXA0blYtVFBQbnd3OHRneFpjX0lfMGRtN28tUGdmY3VGUUVXVkpCdVp5ckRKRDJlZW5wX1BwbjRWeld1dHZfVmJfSFI2SEZmeFFSRDcx?oc=5",
+          "summary": "",
+          "published": "2026-12-31",
+          "lang": "en",
+          "translated": true,
+          "original_title": "Morocco’s economy grows 4.3% in the third quarter of 2026"
         }
       ],
       "hr_trends": [
@@ -2603,14 +2603,14 @@
               "published": "2026-12-28"
             },
             {
-              "title": "모로코 정당들, 쿠바 지지하며 «미국의 침략» 규탄",
+              "title": "모로코는 2개월 뒤 호르헤 빌다 여자 감독의 퇴임을 공식화했다.",
               "desc": "",
-              "source": "Yabiladi.com",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV0xSYV82MWdlVk41NEtKclNmSndoTFJ2NWpWYWNTM3gtbTdEek9ON0V2bGNfTU1jTU5Tc2oyRU9MTGs0S2dEN2RBaXpHRl9iVndHYnpCNmxUbGNtcjM1MnZZZ05nR0tPVVpFXzhYRk92bzJKcmdWdlUtU3FoZG5Ld3RpN1Ftbldud2djZV9B?oc=5",
+              "source": "Times Union",
+              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXM3U0tveUc5VzhxZFFVMmM5LV9DZF8xbHZtSXRjUHA3TGdTczVubHNSY1dlWFJBZWkxOFM0Nk54VTh0LVpQVTk5LXV6WTNLbUhOTlRDdEZFd2N0bWlVM1dUVE5WZHlVeVc1Tk9zakU4d1ppNV85NVV4aEZXYmhUd2lhRGRsX1VPRFpDZ3NIanVzZG1penUtcTVlQlhrdG5JN2ZIZHN3?oc=5",
               "lang": "en",
               "translated": true,
-              "original_title": "Moroccan parties stand with Cuba, denounce «US aggression»",
-              "published": "2026-12-28"
+              "original_title": "Morocco makes official the exit of women's coach Jorge Vilda 2 months later",
+              "published": "2026-12-25"
             }
           ]
         }
@@ -2633,7 +2633,7 @@
         "capital": "Hanoi",
         "population": "103.8백만 명",
         "gdp": "587.1십억 USD",
-        "inflation": "5.1% (2026.10)",
+        "inflation": "3.1% (2026.11)",
         "unemployment": "2.2% (2026 Q2)",
         "min_wage": {
           "display": "약 5,310,000동 / 월",
@@ -2687,6 +2687,16 @@
       },
       "headlines": [
         {
+          "title": "미국 농산물이 베트남에서 기반을 확보하고 현지 기업이 이에 적응하도록 강요",
+          "source": "Theinvestor",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU3JGdExodDFSVjRvS0xJQzk2UFdnMFlnSzJaUG01SDU3cGhiMWZmNlRBMjJOV05SeGV4SEZiakV0eHR1dlp6ekVwS1ZEb096Y0VNNmVJaXhiMkJmT05mRWx5cXFGT3lEOHNqeXJzUlRWeVk0TGNOYzA0blBzZmVwem90UGFlWFZxdDNvMGY4U0dzemJIUVJ2NGRZM1NZVmNGTFQ4UDU2RVc3YXAtUnhJUmdvaXRueHc?oc=5",
+          "summary": "",
+          "published": "2027-01-01",
+          "lang": "en",
+          "translated": true,
+          "original_title": "US agricultural products gain ground in Vietnam, forcing local businesses to adapt"
+        },
+        {
           "title": "중국이 지원하는 자동차 공장으로 인해 베트남이 미국 및 EU의 무역 제한 조치에 직면할 수 있음",
           "source": "Radio Free Asia",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOS1JVlVqUVhhdkNrd1RFZUN6QUJQRnRxQkNCQ3YyMlFJRU1kRm1FYzlSMmRDRWZPeWRWdVFlTHBXS3cwNFM4VVZVaUVOUkNPOW44Tks2d3E5alV3VnFGVE1OZmplOXhqOUdnam5CYjF5Rmo4Yk5GaDlBS0RNVW1MQl9JbEs?oc=5",
@@ -2697,24 +2707,14 @@
           "original_title": "China-backed car plant could expose Vietnam to U.S. and EU trade restrictions"
         },
         {
-          "title": "베트남이 아세안 2위 경제국으로 부상하는 데 별표",
-          "source": "Asia Times",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGR2T0ZYXzZTRXBvQ2V4VWoxOWt0eWZGc0IzQVlzMlB0U0RNbG9xalA1Q1lzWnpqcXRPbmlzNHU2MFpTY0pHMnBaYzdQYUhCOVdvNjVnVFdQcXAxZDhhYnpUUnBLMXF3c0YwMFJpMXJ0X2pScThlQzZ2aThGM1lreW92OERJVU5JVVJJ?oc=5",
-          "summary": "",
-          "published": "2026-12-31",
-          "lang": "en",
-          "translated": true,
-          "original_title": "The asterisk on Vietnam’s rise to ASEAN’s No. 2 economy"
-        },
-        {
-          "title": "미국과 베트남은 보잉 항공기를 포함하고 미국 상품에 대한 거의 모든 관세를 철폐하는 무역 협정에 서명했습니다.",
-          "source": "朝日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BVU5BZnJoN2xHeHlkZzV3VnMzbVNJTXJMUW5Gc285YmVBUjFYQXE4NUZNaEIzbEY2bk0tX2dqUlJ4WjI2MXl1YnNqekpYeVluVUxUMHBRTGxHLW9xOGc?oc=5",
+          "title": "베트남에서 도서 혐의로 투옥됨",
+          "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZQWMyODBTcWswRElEXzJsY0JqMUpYcVNxOGtxQk85eHZvdTNUYjVUX0ZnX2Q0bEtaeEZKM3BFbmt6SzFmc3IwempWcUZGV3BHMGhZMEhMYVZRS3pYM2d5ejNHUy0zY0lHclNFVVNZR0trYTA?oc=5",
           "summary": "",
           "published": "2027-01-01",
           "lang": "en",
           "translated": true,
-          "original_title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods"
+          "original_title": "Imprisoned for a Book in Vietnam"
         }
       ],
       "hr_trends": [
@@ -2831,8 +2831,8 @@
         "capital": "Brasília",
         "population": "214.8백만 명",
         "gdp": "2,796.1십억 USD",
-        "inflation": "4.6% (2026.10)",
-        "unemployment": "5.1% (2026.10)",
+        "inflation": "4.8% (2026.11)",
+        "unemployment": "5.0% (2026.11)",
         "min_wage": {
           "display": "약 1,631헤알 / 월",
           "note": "2026년 기준(참고치), 13번째 급여 별도 지급 관행"
@@ -2999,14 +2999,14 @@
               "published": "2026-12-31"
             },
             {
-              "title": "[단독] 기아, 공장 건설로 '브라질 稅분쟁' 돌파…중국車 공세에 맞불",
+              "title": "[공식발표] '브라질서 우승 확정골 터뜨린 공격수 온다' 인천, 에베르찌 영입...2027시즌 상위권 정조준",
               "desc": "",
-              "source": "한국경제",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wd0ZEbW0ya3NPRVBtTHFzZVFDZFdVTUtKZmNnUVVOTVo3NGlPQzVodm1aVUFQX2RHR3J1MmxxZnhNcTVHckgwQ2ZxNjB3WkhqeS1PTnJHYTBDQQ?oc=5",
+              "source": "Chosunbiz",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWExhcjR2WE9CTnJXTkRkY0s3aTB6MVdTZ1NqZDZvbEdYSXRRYXlvRHMzaW5zVW9sS1JGdWlLUVVMQWIyYjRQdUJOM0pYc2E3NFBveS1oX214ZzdsQnR5QVNTLTNod3U4NWFSTE5ya3VCRENrVWtjYThETE8taElzMWllSdIBlwFBVV95cUxQUDk0andXS2ZTeVZybFJUWFNWTDh5cENEZ2tnclo2czN0Y1NRbnFxcjFrdVBSd1hTQ2JIakV6eGR2VzIxWndYaEEwM2NNa1R2VWFRNXQ1ckZvZUVwY3Exb1h3cFI1OEJXS24wSjlmUzZ6TlRZaEtfbGZ1SFFnRm4xcl9KbXhERXhZUEM0YUJ6dTE2Vjh4VFc0?oc=5",
               "lang": "ko",
               "translated": false,
               "original_title": "",
-              "published": "2026-12-22"
+              "published": "2026-12-30"
             }
           ]
         }
@@ -3029,8 +3029,8 @@
         "capital": "Riyadh",
         "population": "37.5백만 명",
         "gdp": "1,427.7십억 USD",
-        "inflation": "1.7% (2026.10)",
-        "unemployment": "3.0% (2026 Q2)",
+        "inflation": "1.7% (2026.11)",
+        "unemployment": "3.1% (2026 Q3)",
         "min_wage": "법정 최저임금 없음 (자국민 대상 기준만 있음)",
         "min_wage_note": "",
         "sites": [
@@ -3090,6 +3090,16 @@
           "original_title": "Saudi billionaire sells stakes in US, Chinese companies as he pivots to Saudi economy"
         },
         {
+          "title": "CHANGAN UNI-V SPORT 2027 사우디아라비아에서 개막",
+          "source": "Business Insider",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUmR4OGc0cUt0SFVENU0xR0tjbERMVmx6YkRmTzZKb0lsV0xWMHoyVVRYaWpMVGJqajFMb3JZaEh3ZHRrUnI3MlF3SXU4aWU3TXpOLUFIcEt6NFNsYmNIRi1hc1NFZlJzWDhtazRFN1JVT0UwTm1ZTWtjOFRCWmJmUkdkbDd2djhkcTNQRF8yUGVjcmFybEQ1bzY5OEF2YVlxaDNKMC1CcWJaemI1ZHk5SFVURHRmS1JVQVhDaXhHLUdFWkxObWx4aA?oc=5",
+          "summary": "",
+          "published": "2027-01-01",
+          "lang": "en",
+          "translated": true,
+          "original_title": "CHANGAN UNI-V SPORT 2027 Launches in Saudi Arabia"
+        },
+        {
           "title": "거래 마감시 사우디아라비아 주식 상승; 타다울 전체 지분율 0.17%",
           "source": "Investing.com",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONXhOQ0plOTRfQ21NczN1ZUJoNEhocHFNdU1jYWtOeGhnZTJBWW9Jb1hlS2FCdVhSQ2Zubi1IazFnLVBneEg1dmhLLXQwTlJfUXViMk5wQW9fSmF5LXZQZlJidzFUblpBTzF4SnVkci15X1lfa2UxcmRtTzZQekZoSUwtWFdEX1Vld2ZCa0hxaFNBclI5dnRjbW55cVd2Qi1yY2FXYWtNRDNkMFNXS1BUcFpJbWhhbm9QOEZOVnRVLWM4WnRU?oc=5",
@@ -3098,16 +3108,6 @@
           "lang": "en",
           "translated": true,
           "original_title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.17%"
-        },
-        {
-          "title": "사우디아라비아는 2027년에 투자를 경제적 수익으로 전환할 것이라고 전문가들은 말합니다.",
-          "source": "Arab News",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOFBhMG5qRml4b0VvVUJvNEdaYUlVamdPdDRQRGNXbnFUTFFsSXVCU29sdEQtZVgyU2cyWEhlODlybm00ZmE4YXV6NHpiMm91Y2pBekJKcC0yQm1FWkxPQzAwdm5teGZ3LUd1SjlkOFVDendtTWkwdUVBNDhxVE0wTGxseHB3b05TY21JZTFnTVZhNEdWazM3NnBNd1E1T3ZnbkktV05GbkFCT2xQbkdHcXY1V05zZw?oc=5",
-          "summary": "",
-          "published": "2026-12-31",
-          "lang": "en",
-          "translated": true,
-          "original_title": "Saudi Arabia to turn investment into economic returns in 2027, experts say"
         }
       ],
       "hr_trends": [
@@ -3137,6 +3137,16 @@
               "published": "2026-12-27"
             },
             {
+              "title": "WRC 사우디아라비아 랠리 개막… 시즌 최종전, 오지에·에반스 챔피언십 향방 주목",
+              "desc": "",
+              "source": "다나와 자동차",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BekJ2OUd4OXNnWktGdVZTNVVkY3ZZREhHbGhJcUZfbl9FNy00NDJDQTlqeENzdWtnVGR2RHpZOFZhd0tuZjdGa1hlcUVPRHlBRDhHTHUzcFk0Z3R6?oc=5",
+              "lang": "ko",
+              "translated": false,
+              "original_title": "",
+              "published": "2026-12-30"
+            },
+            {
               "title": "제다에서 열리는 최초의 사우디아라비아 그랑프리에서 팀과 드라이버는 어떤 타이어를 갖게 될까요?",
               "desc": "",
               "source": "Formula 1",
@@ -3145,16 +3155,6 @@
               "translated": true,
               "original_title": "What tyres will the teams and drivers have for the first ever Saudi Arabian Grand Prix at Jeddah?",
               "published": "2026-12-22"
-            },
-            {
-              "title": "Juventas CAR T-세포 백혈병 치료제, 사우디아라비아에서 승인 획득",
-              "desc": "",
-              "source": "GenomeWeb",
-              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0R1X0NnWTNoblNaQWhGOVAtUUhpS1R3bUdDTm1DclJ6R3pFZ2ptRTZWZ2lEWjFjSC1yUVlUamtlTjZ5T1FaN0hheFJzc2tCMjlNVWhoTzVQU1hGRVZTcFkwRmV4a2xLU3dMWGRETzgyX3hUaEwxMlEySEczWDBaXzR5bzVza3hmWURWdU5ySEIwWU9aU3ZTQUhqZ04taHRWay1V?oc=5",
-              "lang": "en",
-              "translated": true,
-              "original_title": "Juventas CAR T-Cell Leukemia Therapy Garners Approval in Saudi Arabia",
-              "published": "2026-12-31"
             }
           ]
         },
@@ -3172,16 +3172,6 @@
               "translated": false,
               "original_title": "",
               "published": "2026-12-30"
-            },
-            {
-              "title": "사우디아라비아 수도에서 공중 위협 경고 후 원인 불명의 폭발 발생",
-              "desc": "",
-              "source": "Laodong.vn",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNmNiZEw0YWZXcE9Wbmc0MXoyQ1FUZUxKRGk1bkN3VExuWkpLUjhtT2VubzNLNDlZYzNqZUh1cnlpUDVCSnpOdmwxYWJoaVhtRXVKaUxQT3BveDZnVUZuZkJjVzUyZm51VW9SSVZvT2ZZMEtERTZ3T0FIMDAwcVBKWG8tRjFKek5kT1Q1cXlOSFlXUE40TU5SREFBV0VkN2tSZGZzV2VpWVUzZFdiWldoSElxdXE3M3JOM2N3M1Nn?oc=5",
-              "lang": "ko",
-              "translated": false,
-              "original_title": "",
-              "published": "2026-12-31"
             },
             {
               "title": "사우디아라비아는 후티 반군의 상업 타워 공격 위협에 리야드에 잠시 경고를 발령했다.",
@@ -3202,6 +3192,16 @@
               "translated": true,
               "original_title": "Yemen’s Houthis say Saudi strike kills at least 19 at civilian camp",
               "published": "2026-12-22"
+            },
+            {
+              "title": "후티족이 운영하는 TV 방송, 사우디아라비아의 예멘 공습으로 11명 사망 보도",
+              "desc": "",
+              "source": "The Jerusalem Post",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NaXNlMDVVbUptNkdKd3Bvc2lER3RSTlpZT1J3VUdUWnd5SzFJRTBrOElkYXI0U0w5clQzUnBsRkJwSHN4TXpTN0FqVjhSV2pNUkxhNjJuSnhrSy0y?oc=5",
+              "lang": "en",
+              "translated": true,
+              "original_title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+              "published": "2026-12-28"
             }
           ]
         }
@@ -3224,7 +3224,7 @@
         "capital": "Belgrade",
         "population": "6.4백만 명",
         "gdp": "120.3십억 USD",
-        "inflation": "4.4% (2026.10)",
+        "inflation": "4.6% (2026.11)",
         "unemployment": "7.7% (2026 Q3)",
         "min_wage": "RSD 87,207 / 월급 (2026-07-01 시행)",
         "min_wage_note": "",
@@ -3359,14 +3359,14 @@
           "tag_class": "bg-indigo-100 text-indigo-700",
           "items": [
             {
-              "title": "러, 세르비아 폭발물 공장 폭발 배후설 일축…조사 참여 요구",
+              "title": "“세르비아 공장 폭발-루마니아 상선 공격 러 배후” 지목 잇달아",
               "desc": "",
               "source": "동아일보",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRcTIxc2Y3TXhPdDFPb3V0Z1VFZWpCa3AyTTY0RXpra0hLdDR4NFNnaUZuXzNtc1FlaEV3c0tFLXBMU0VNUkZUY2NNT3NsZFNPRnFMRV9kQllXemhTaFNlTVdSNVRUUlZCN2pEbUtSR0pYTm_SAWZBVV95cUxPREFFWnRRRm5vcV9LNDRaSm5Od29ocHVkZ2c2c1BsbE0xOUwzT0xpdkczdjd0QnNOOWZVV2RYNFRPWXM5OHZ4UXpJanYwQWJrM2xQaDVUN2RYUzFOaV9ERDR6OEVtWVE?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RNDVrTkNESEJkTjRGMnN1VnpZWVNEb3c3RnlXRzJxUXd4Y0I2U2ZGVElrRnRLcWFlUV9nZTIwalhlRTZsWEVrQlBCdksxenFmRGdFUGRpQUhtd3A3ZzE4Z3FLX1c0U2JaNExFelJmbUYtZWvSAWZBVV95cUxNRU5yOWRfSXJjbXZlczZ5SUxsY0czRlBqTzBDdkhPWW1OenR5REM5NkZ1Z1FodGJHUl9KdU1VY1MtM2ZMNl9mMHFPb0MtS1dhd2hQR3NGZ1o0ZTVFalB4V0lSTGhRNUE?oc=5",
               "lang": "ko",
               "translated": false,
               "original_title": "",
-              "published": "2026-12-22"
+              "published": "2026-12-21"
             },
             {
               "title": "EU, 세르비아 폭약 공장 폭발 사건 현장 조사 위해 검사·전문가 급파… 미·영도 수사 지원키로",
@@ -3419,8 +3419,8 @@
         "capital": "Stockholm",
         "population": "10.8백만 명",
         "gdp": "768.4십억 USD",
-        "inflation": "0.9% (2026.10)",
-        "unemployment": "7.7% (2026.10)",
+        "inflation": "1.9% (2026.11)",
+        "unemployment": "7.9% (2026.11)",
         "min_wage": "법정 최저임금 없음 (단체협약으로 결정)",
         "min_wage_note": "",
         "sites": [
@@ -3470,6 +3470,16 @@
       },
       "headlines": [
         {
+          "title": "캐나다는 체코를 꺾고 1위 그룹에 올랐고, 미국은 스웨덴을 꺾었습니다: 월드 주니어스의 교훈",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ1BWeEpsNGVkTG16NkhNai0tSUpGNlhjMklabUYtRTlRNDZvU2RMVmZidnMwN3NnREdOWExvb1RlU3RuWXpTVm91UXVobDRNOXV6RkhUUGtNemtyY3lDeUZnNmszTW0xXzRISzh0WFBUbkpPWmVEWFZmckNFeGxwVGM5eF9tNGNmRmpkaEdVWV8wMmJaRDZSVHd2T2U?oc=5",
+          "summary": "",
+          "published": "2027-01-01",
+          "lang": "en",
+          "translated": true,
+          "original_title": "Canada crushes Czechia to top group, USA routs Sweden: World Juniors takeaways"
+        },
+        {
           "title": "약 30년 동안 그는 스웨덴의 쓰레기통에서 캔과 병을 골라 도서관에서 무료로 비즈니스 신문을 읽었습니다. 60세에 사망한 그는 금괴 124개를 포함해 140만 달러를 남겼습니다.",
           "source": "24/7 Wall St.",
           "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPcWl2emNmNlYtZHhhZVphbURodmxhS0tkblBJQ1FWNjJBRlo0cVdabFVCeUJCWFJUQmkwcUtWdXZxc012MmZmTFNibXZKeUhXZDRfSDVKekJOSzd6ZkYwZEJkQmxxNC1WMmo3aXYwOS1IVmw1VGlOWThuYVZDbGIxRXo4OWZPOGM5T1BMOS1mdS1HSlpLc282QURiSEY4dmkxUjZoNElkYmlJTGtlR25pSjc4X05fTERjTXNMTElzTGxTbFdYb0N2Y0x5YjZ5ZExJYmJBcThCOGJHb1VyR2hlWnlmYWRZU2o1LWJhYVE1M2s0NnpJTS1nVlc3dEhOeU56dWRIel9yTEpyaExwaTdFN2JvaHhLLVBfeWhCM01aci1fMUdEQUNnWXJlXzNJSDZoRDhKajFOMUhkZEtNRlF0TlVVaWtCZEFLYloyTjBPdERYVlNMZDNTYlQxQQ?oc=5",
@@ -3481,23 +3491,13 @@
         },
         {
           "title": "스웨덴, 정부 지원 결정에 앞서 Stegra 분석 심화 예정",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3lxUV9iWlhCMDF5RHNXWjFiaUVldThtN2FnaVF0bkdBbzlrRTdCblB0VGpReW5ldFNqR3RpODVWWFBDaDdud0pTSEhFcXhwX0xkV001Mng2cGJmcGhXWEJweUNJRHk0ZUpObUFTcjhFQmQ0LU4zejBNQ1I2MFZnUG56QzJvbXBQVUR2d2pNbDNKT29CeWFVRHZsb0dQalhicUhNLUNZdHI0QmdFNko1Qy14VQ?oc=5",
           "summary": "",
           "published": "2026-12-30",
           "lang": "en",
           "translated": true,
           "original_title": "Sweden to Deepen Stegra Analysis Before State Support Decision"
-        },
-        {
-          "title": "스웨덴의 볶은 땅콩 가격 및 거래 — 2026년 시장 전망",
-          "source": "Tridge",
-          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNQ1o1eEFYU0ktZC1HbU1iQkRMVElZcW9ZLXNNWVBGc2lyWG1ZY0N0Z0VXLTliU1pBLVpSNDNKZ1lGUThLTDRqUkFqWF80NDFRRnBmT0JtV1I0QThyRlJ4dU5YVUlvcF9Yd3FReE4yWWxKTDRnZXBma1IteS1GZkMtNF83Q25VMTZtZGM1RTgxX0xreUN3RHMzQVFDTkFqN1l6VmZsTVg5SFBNQk1iWTFJVWdhWnpTQmlMWmZfY2VZVEpuWWZVc3BzeVkwSGF1SHd2ZE5RLXJaTG9LYUh2TWh0NVN5MDhJRHFGMEpTNDRxQXV5VU1ob3ZOOWJyazZuQTJNUXlncHA5WjZmcmozUk9vS21jNHB4YzdJYWxjV2NjUU1teXJad08tcHIzMmlIQmEzWURN?oc=5",
-          "summary": "",
-          "published": "2026-12-29",
-          "lang": "en",
-          "translated": true,
-          "original_title": "Fried Peanuts Prices & Trade in Sweden — Market Overview 2026"
         }
       ],
       "hr_trends": [
@@ -3584,14 +3584,14 @@
               "published": "2026-12-28"
             },
             {
-              "title": "EU 법원: 스웨덴의 세금 공제 요건은 EU 법률을 위반합니다.",
+              "title": "프랑스의 Lisnard가 인용한 스웨덴의 '교육 바우처'는 학교 분리에 기여했습니다",
               "desc": "",
-              "source": "kpmg.com",
-              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaElIWjdBM1M3RVZRRC1peldFZVlZbC1VTFVGMVZwZ2ZDUTRXZnNSMmdfdE94X2o0bU9LWmR2dTNWdzFMODlGTGpKTnQxS2ZmTWJidVl2UWN6M1Q5dmNQWkxtUUZrb3FwM3ptaDJaWUtVUm01Q2hEMENoVjBWZmJNaF9vYmpYV085a3VYWUdZRm9iQ2FDOW1DMjg2T0o2MDFrbXltUVFKZnBmSmswSDBZYm9qbTA0ekY4anZ3?oc=5",
+              "source": "Le Monde.fr",
+              "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQY1AxMU9LX3dhM2tWd3hzWURJRXd4dnQ1VlJPMFR4TW5XQkhSWVlPY3JEcVFoZzB4UzZlT2g3SEZndHJJZV9XRG80eWJvTkI5Tjk3TlV4aXJyM3YxZ2dWNDFCSzhOS3RDaTBDZElRMnVhSm1SSktNS0p6cTNRXzZuRXR1RFRqWGR0ZHhOMU5DOHpKR29tOWVFRzJnMEhhSjFUbm5rWTFnTkNfUTl5d1drRzZYSnVTMnItWlkwNXdSVnEtWHFYWEZRRllOR2tvUzZaU01XeENRM2ZGOFlpckRpaHpRQ21WeGRPMFBsbHFEXzctRWZmLUlscFFFWkEtSXBFOGpIUFdaclpiVWphWllqSHVIU0Y5V0FJV1M3bDBvZnE?oc=5",
               "lang": "en",
               "translated": true,
-              "original_title": "EU Court: Sweden’s tax deduction requirement breaches EU law",
-              "published": "2026-12-21"
+              "original_title": "Sweden's 'education vouchers,' cited by Lisnard in France, have contributed to school segregation",
+              "published": "2026-12-24"
             }
           ]
         }
@@ -3614,7 +3614,7 @@
         "capital": "Madrid",
         "population": "50.4백만 명",
         "gdp": "2,193.4십억 USD",
-        "inflation": "4.1% (2026.11)",
+        "inflation": "3.5% (2026.12)",
         "unemployment": "10.2% (2026 Q3)",
         "min_wage": "EUR 1,425 / 월급 (2026-07-01 시행)",
         "min_wage_note": "",
@@ -3732,10 +3732,10 @@
               "published": "2026-12-22"
             },
             {
-              "title": "CATL, 스페인에 스텔란티스와 합작 배터리 공장 설립 발표",
+              "title": "[글로벌 차 지형] 비야디 스페인 사군토 비공개 방문… '유럽 3각 벨트' 타진",
               "desc": "",
-              "source": "다나와 자동차",
-              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EV2FQQ2dBbWhzOWF2VGZvaVE1bDB5OW8zaTZYTUllY25CVkJncGtoaTNBRjMyXzJTWFF1VVhZcW0ydjRkSXg2Xy1CTDM?oc=5",
+              "source": "글로벌이코노믹",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV1d5eG5XVlpnV2c5RWFud0N3d3BUcnYyWld3cUxWMk9fcXUwTnNQRkY4TTd6NEN2aHpaR3c5N25EUVZCSGxnZkFJcTRSOVZNU1B1NG9ud1g5LTM2aUZyNmxrVFEzSjl3V01KZDNSSGRFdWthSzk5YVVZTk4zbklvVDJB?oc=5",
               "lang": "ko",
               "translated": false,
               "original_title": "",
@@ -3809,7 +3809,7 @@
         "capital": "Singapore",
         "population": "6.2백만 명",
         "gdp": "706.7십억 USD",
-        "inflation": "1.9% (2026.10)",
+        "inflation": "2.3% (2026.11)",
         "unemployment": "2.0% (2026 Q3)",
         "min_wage": "법정 최저임금 없음 (업종별 점진임금모델(PWM) 적용)",
         "min_wage_note": "",
@@ -4075,14 +4075,14 @@
           "original_title": "Despite gender bias, Emirati business women hit new record in 2026"
         },
         {
-          "title": "아랍에미리트 디르함 - 유로 (AED - EUR) 환율",
-          "source": "Business Insider",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JTFpQM3p5Z3h1SWR4U29QLXVWZ2pEZ1JBMUo0M1REZFNFMVhyVnN6Y1B4b1NrSkxzMTVnN1BWaVhMZTVRYllJaU96cjE1T3RDUXBWcm1YYTVFMjROVjN0VFUwN0V0ejlid2c?oc=5",
+          "title": "아랍에미리트 연안에서 피격 후 화재가 발생한 선박 및 기타 중동 소식",
+          "source": "The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ0NzVDZ4dDdINDBGR1VkU2tLQXlkU1VvRWtJanBWOUoxaVVSWl80ZVlDaGh5V2o1TjVPaGt6RGF0eGVTbzdCZjctNDl2YjREVUhJbzA2UTdDSU53VVdpSGVTVk5kM0NlSlEwMWpZOF9rcUFkdmJWVkNiZGh6RXNNNjVMZFlZXzE2U3RJaVJrMVhRQ3BnS3I0Mk8zZkhUWThTcmc4M0ZtSEpQQlVVWk9TcFBSUGNuZlh3T2k0bGlRVVlPdm1NWWVaX2tjX29kS2l6QUxpemtHcnpPT2M?oc=5",
           "summary": "",
           "published": "2026-12-31",
           "lang": "en",
           "translated": true,
-          "original_title": "United Arab Emirates Dirham - Euro (AED - EUR) Exchange Rate"
+          "original_title": "Vessel ablaze after being struck off the United Arab Emirates' coast, and other Mideast news"
         }
       ],
       "hr_trends": [
@@ -4100,16 +4100,6 @@
               "translated": true,
               "original_title": "New Year's Eve Emirates",
               "published": "2027-01-01"
-            },
-            {
-              "title": "아랍에미리트 연안에서 피격 후 화재가 발생한 선박 및 기타 중동 소식",
-              "desc": "",
-              "source": "Idaho State Journal",
-              "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRmNjdDg5aGxwQy0wRFVfeE52aFl2MzlSUnV1LW5tRjQ3dVRrT3pFRDJPVWFDSnZNMkVRTEZ2dnJsaVJaemZKUF9FYlVKakx2di1TREpMdmlYRVY2U1NYWW9zbWVfZzloSmlBN3BwWWdQendhZHAwQ1pVS1VnWGtjUEszbUlGQ3kxVG5iZWY0X1pCS1JXRTdaRm13dXhjbUhWZzRHTlJrQThFMnczVTBoR1dpQm9pTWRSMGRMSW53U2pFbUpmVGY1ODhsSWRNczhqODg2TU13N2Vmd0lPbWxqcmJvMkNVaVJvUWdEZ2ZYWkxWRVd0Z0dTUkNsMjhEcndrUTBGelJMUDJ3V3dpV0pVc0RKMGtTQQ?oc=5",
-              "lang": "en",
-              "translated": true,
-              "original_title": "Vessel ablaze after being struck off the United Arab Emirates' coast, and other Mideast news",
-              "published": "2026-12-30"
             },
             {
               "title": "에미레이트 글로브 어워드 축구",
@@ -4130,6 +4120,16 @@
               "translated": true,
               "original_title": "Emirates Boxing",
               "published": "2026-12-25"
+            },
+            {
+              "title": "르클레르, 아부다비에서 열린 시즌 후 테스트에서 1위 차지. 사인츠, 오콩 등 신규 팀 데뷔",
+              "desc": "",
+              "source": "Formula 1",
+              "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYWQxN0dPVmZoUkFKcFpBbFdNOEozS2dxSGV6ekV3M2hNa2J0NnY3NU5oLXYzdjI2dmhibm9vcjIxMHlMTGZua3ZDYjVkNjYtTmZDWXBFMU8wNHU1QXFEd1JLOHBGZzdaNnJOV0pvTl91N3NaU0REY1p4dHRKRmloOTlTU3ZVeU9Pc0N4ekdDTk11SDB3d2tVUi1Hd0hUU3dVLXl3cWlSbUJYZHI4NmhybEpRbm9JeXdyNGx2aHR3YXFnUGM1b3pBWnBHVzlxTU1jYi00NkhPTjh3dFQ2?oc=5",
+              "lang": "en",
+              "translated": true,
+              "original_title": "Leclerc tops post-season test in Abu Dhabi as Sainz, Ocon and more debut for new teams",
+              "published": "2026-12-18"
             }
           ]
         },
@@ -4138,6 +4138,16 @@
           "tag": "노동법·HR·임금",
           "tag_class": "bg-indigo-100 text-indigo-700",
           "items": [
+            {
+              "title": "아랍에미리트 국경일 기념 국기 점등",
+              "desc": "",
+              "source": "서울Pn",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWNJNld5ay1iRTJKVEFKc0ZLUGtHb2l0R0liTE9DOHhSd3BJU3kyYnlUTEw1ek5kS0R5ZUNNdWFYZnZnTWtmZkh4QjJFdVlEOVpFbllBYy1VdFNHVktoRFJCSDVjR3hwVnhnVFBlVDgxMkQzTVVrdmtnUEZPeXRWd0J3S2Y?oc=5",
+              "lang": "ko",
+              "translated": false,
+              "original_title": "",
+              "published": "2026-12-29"
+            },
             {
               "title": "국군보다 아랍에미리트가 먼저 산 현대위아 105mm 자주포 수출",
               "desc": "",
@@ -4167,16 +4177,6 @@
               "translated": true,
               "original_title": "United Arab Emirates: Employment & Benefits – 2026 Highlights And 2027 Outlook",
               "published": "2026-12-19"
-            },
-            {
-              "title": "UAE 해안 및 기타 중동 뉴스에서 발사체 공격으로 선박에 불이 붙었습니다.",
-              "desc": "",
-              "source": "KSL News",
-              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWdiVW5LRHNLMlZndUhBcDgyc0xXTW9BVFR3RzAtS2J5Zlpnbl9TblA3aS1PVWVhMk9vYVJVZTVNN3pZdzBmdHVKdkVkcEU2NzJHSG83ekMtOWpaNUhhWC1Da1hvVk50WU5aLUtRdWtTMWVyZGs3YWR2WDVYeS1rOXNlWDV1SFdEdnN0RzVnREZGTXJyM2pTb0hVVWNSdzRFLTFGdU9UaFNpNWczTzdGQ0FYY2xPb1JmTGZGYmdDTQ?oc=5",
-              "lang": "en",
-              "translated": true,
-              "original_title": "A vessel is ablaze after a projectile strike off the UAE coast and other Mideast news",
-              "published": "2026-12-30"
             }
           ]
         }
@@ -4199,8 +4199,8 @@
         "capital": "London",
         "population": "70.1백만 명",
         "gdp": "4,488.9십억 USD",
-        "inflation": "3.6% (2026.10)",
-        "unemployment": "4.6% (2026.09)",
+        "inflation": "3.6% (2026.11)",
+        "unemployment": "4.7% (2026.10)",
         "min_wage": {
           "display": "£12.71 / 시간",
           "note": "National Living Wage(21세 이상), 2025~26년 기준"
@@ -4397,7 +4397,7 @@
         "capital": "Vienna",
         "population": "9.2백만 명",
         "gdp": "642.0십억 USD",
-        "inflation": "3.2% (2026.11)",
+        "inflation": "3.1% (2026.11)",
         "unemployment": "7.6% (2026.11)",
         "min_wage": "법정 최저임금 없음 (단체협약으로 결정)",
         "min_wage_note": "",
@@ -4485,16 +4485,6 @@
           "tag_class": "bg-rose-100 text-rose-700",
           "items": [
             {
-              "title": "기아, 오스트리아 최대 보험그룹 손잡고 유럽 디지털 차보험 시장 진출",
-              "desc": "",
-              "source": "더구루",
-              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DVFVjaldMRzlqVG11UDhxbUxNMG9xamtLLVY3SExvVTd5RzhDdzlOaVNEeG5xR01pemVpZnJUaHZXa09WaDF2YVlYeDlMQnlPcDRWUGlxR3NXdFZicjVrM1F6MA?oc=5",
-              "lang": "ko",
-              "translated": false,
-              "original_title": "",
-              "published": "2026-12-23"
-            },
-            {
               "title": "중국 GAC, 오스트리아 마그나 공장에서 아이온 V EV 생산 개시... 유럽 현지화 전략 가속",
               "desc": "",
               "source": "다나와 자동차",
@@ -4523,6 +4513,16 @@
               "translated": true,
               "original_title": "Bearman counting on tyre choices to pay off on race day in Austria",
               "published": "2026-12-22"
+            },
+            {
+              "title": "오스트리아의 일상생활",
+              "desc": "",
+              "source": "Idaho State Journal",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTk9DUVlUaGdRR18wVEVlYjdPcDZGQUxYbzM3aFprNGlocHBLRVUta0pMS1RfdEtNLVctcnhPdlgwSm1HR3pKMzd3NENiZXJiYk11ZUhyYWRzR2Q5SDVtbWh2b1Fha3RZZzhhaDRFQllGX3BnVGprV1pvOWdPQkpDTUdVQzBubXA5TTkxcmx4VXBRTkg3RGxBSHFkeFByV2p2azBqZUdhd2U?oc=5",
+              "lang": "en",
+              "translated": true,
+              "original_title": "Austria Daily Life",
+              "published": "2026-12-30"
             }
           ]
         },
@@ -4592,7 +4592,7 @@
         "capital": "Kyiv",
         "population": "32.9백만 명",
         "gdp": "245.4십억 USD",
-        "inflation": "11.0% (2026.10)",
+        "inflation": "12.0% (2026.11)",
         "unemployment": "13.5%",
         "min_wage": "UAH 8,647 / 월급 (2026-07-01 시행)",
         "min_wage_note": "",
@@ -4643,16 +4643,6 @@
       },
       "headlines": [
         {
-          "title": "러시아와 우크라이나, 포로 교환으로 인한 무역 휴전 위반 혐의",
-          "source": "NBC News",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlhUZGJBQ3F1MlpsbjZ1QWktNl9ZUGs1NHlwTEZmM2RNZVdzWU4yRXh4NExTMDlrOTVhQ3ViOGpHQmd5bXJfeXJuRXVZWFMyZzVELWhqSWI0bElOZTdjT3Z1WTVDbmZERWZ1SmpaWmhOMWZLMzhRYzdERWNzQ0FzREZfMmYwSmZqMUFMM19yRHNhQTJUSnBJeWlGT01VZXdMVkJ6SmZZbWtQM1dnUEJ0NFFObw?oc=5",
-          "summary": "",
-          "published": "2026-12-31",
-          "lang": "en",
-          "translated": true,
-          "original_title": "Russia and Ukraine trade ceasefire violation accusations as POWs exchanged"
-        },
-        {
           "title": "러시아와 우크라이나가 휴전을 위반했다는 비난을 주고받은 뒤 새해를 맞이했습니다.",
           "source": "Reuters",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
@@ -4661,6 +4651,16 @@
           "lang": "en",
           "translated": true,
           "original_title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce"
+        },
+        {
+          "title": "러시아와 우크라이나, 포로 교환으로 인한 무역 휴전 위반 혐의",
+          "source": "NBC News",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlhUZGJBQ3F1MlpsbjZ1QWktNl9ZUGs1NHlwTEZmM2RNZVdzWU4yRXh4NExTMDlrOTVhQ3ViOGpHQmd5bXJfeXJuRXVZWFMyZzVELWhqSWI0bElOZTdjT3Z1WTVDbmZERWZ1SmpaWmhOMWZLMzhRYzdERWNzQ0FzREZfMmYwSmZqMUFMM19yRHNhQTJUSnBJeWlGT01VZXdMVkJ6SmZZbWtQM1dnUEJ0NFFObw?oc=5",
+          "summary": "",
+          "published": "2026-12-31",
+          "lang": "en",
+          "translated": true,
+          "original_title": "Russia and Ukraine trade ceasefire violation accusations as POWs exchanged"
         },
         {
           "title": "러시아-우크라이나 무역, 포로 700명 교환으로 신년 휴전 파기 혐의",
@@ -4787,7 +4787,7 @@
         "capital": "Cairo",
         "population": "112.3백만 명",
         "gdp": "486.2십억 USD",
-        "inflation": "12.7% (2026.10)",
+        "inflation": "14.3% (2026.11)",
         "unemployment": "6.0% (2026 Q3)",
         "min_wage": {
           "display": "약 7,000파운드 / 월",
@@ -4985,8 +4985,8 @@
         "capital": "Rome",
         "population": "58.8백만 명",
         "gdp": "2,772.4십억 USD",
-        "inflation": "5.5% (2026.11)",
-        "unemployment": "6.3% (2026.09)",
+        "inflation": "5.4% (2026.11)",
+        "unemployment": "6.5% (2026.10)",
         "min_wage": "법정 최저임금 없음 (단체협약으로 결정)",
         "min_wage_note": "",
         "sites": [
@@ -5056,14 +5056,14 @@
           "original_title": "Italy consumer confidence hits four-year low, business morale rises"
         },
         {
-          "title": "투르키예-이탈리아 무역, 투자, 국방 부문에서 2027년 300억 달러 돌파 예상",
-          "source": "Hürriyet Daily News",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOS0yQWFyQVQyRWl2YXRZeERTN1JxM0Y5TGRFVUMyeUFremQ0dHhEY3hCMGZUSGZWRFE3cnRxTV9pMEF3czJqNGxTT2lVb3p5VFBTbldvWU5QMDdwdy1KWWV5bXg4RVpKbUlhMTN5RnVlN083bldMZ3A0TEV3bkZfX0NybHF4aWIwTXlEUUJRX2pOdUN3SVNqbjFIWUZLMzF4RzJjNzhVSW9pNEdGM1JEd3YwYVI?oc=5",
+          "title": "이탈리아 기업 신뢰지수 12월 상승, 소비자 심리는 예상외로 하락",
+          "source": "Fresno Bee",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04MDhySFdQdFQzWC1zRkMydmRyQWpmUEo5a1o0bG91MWNkZERYb1FOSlVmdDJNVTNpb2J2X1JfQ2RsZFJoWjNRZ2pPTmk1V21obHA4V281S2xJOEJ2TDF1TUtVQVVIdkU3MWp6c1VIZzg1TDdkc2U2Y0QzQUdBTW8?oc=5",
           "summary": "",
-          "published": "2026-12-31",
+          "published": "2026-12-30",
           "lang": "en",
           "translated": true,
-          "original_title": "Türkiye-Italy trade projected to top $30 bln in 2027 on investment, defense"
+          "original_title": "Italy business confidence rises in December, consumer morale unexpectedly falls"
         }
       ],
       "hr_trends": [
@@ -5180,8 +5180,8 @@
         "capital": "Tokyo",
         "population": "122.0백만 명",
         "gdp": "4,467.6십억 USD",
-        "inflation": "2.3% (2026.10)",
-        "unemployment": "2.4% (2026.10)",
+        "inflation": "2.5% (2026.11)",
+        "unemployment": "2.5% (2026.11)",
         "min_wage": {
           "display": "¥1,121 / 시간",
           "note": "2026년 전국 가중평균, 지역별 상이(도쿄 ¥1,226)"
@@ -5197,8 +5197,8 @@
         "is_base": false,
         "unit_base": 100,
         "decimals": 1,
-        "current_rate": 812.0,
-        "change_pct": -1.1,
+        "current_rate": 813.1,
+        "change_pct": -0.97,
         "history_labels": [
           "2026년 2월",
           "2026년 3월",
@@ -5225,7 +5225,7 @@
           847.3,
           834.5,
           821.0,
-          812.0
+          813.1
         ],
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPYKRW=X",
@@ -5244,16 +5244,6 @@
           "original_title": "Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy"
         },
         {
-          "title": "매파적인 Fed에도 불구하고 일본 엔화가 2027년에 반등할 수 있는 이유",
-          "source": "South China Morning Post",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjJHR3F0VFBLZ2ljNkhlV3B3Q0xyTVl1bVBjWnRsbFI2clZYdHpBSWRHTW9CSFhGa1dmQ3hyeDI4a1lnZmVqUzBPakNub3kwLTBqLXg5bHpoVXdIYVpMaTJYU3gxRHlmLUl1VzJ5clF2ZU1mN0pLaTNrVF9maUpqYVFsb1dqTHJiTFdLcHNqaDk4eS0zSlA0ME5OSnFCQms0Z0lIdThJREF6cU5fZFdfMVZudWFQRndkaHRsNVJqZ9IBvwFBVV95cUxOX3ZHU08xdktMZE5GNmd4YnlwcnY5ck41U2lldTg1VTFteThVaFY0VFYwSUM0YTZ6a0lxX0VBeFdKMGV0VXlSME4tY2FheVIwYkJhVEpqS0xGTkRKWFJFUFZXUUpJWHhGaGQweFVsd19XRzZZMXBrN3d4UXlJazdSRXlQVTFIR2pfT19JWTFMb3RiYTF1ZjJhNVA0TnJ3NXZlMFRFTDMzUGZ6cFhHWkdXUG9RUm4zbktSX3l0MVVTcw?oc=5",
-          "summary": "",
-          "published": "2027-01-01",
-          "lang": "en",
-          "translated": true,
-          "original_title": "Why Japan’s yen could stage a comeback in 2027 – despite a hawkish Fed"
-        },
-        {
           "title": "AI 및 칩 수요는 2027년에도 일본 경제를 지속적으로 뒷받침할 것으로 보입니다.",
           "source": "The Japan Times",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLWtMeVZpcHVkYXQyd2lId1h4ZnY4dmQycmJYNGdGcm85cnl3SHBwYzF4WDdSUEtSb0VQM3lLQS1nUFk4X1BiYXd4d0ZMRERDZm5JTGd6OWlkQnlyRlNLbXpOU2Jwd00zT3F0TEdpcFFnNDlaZXJLT1p6eG04d1hXNGhzTlJWSWhiNU5DeXNFS0dhQmlt?oc=5",
@@ -5262,6 +5252,16 @@
           "lang": "en",
           "translated": true,
           "original_title": "AI and chip demand seen continuing to support Japanese economy in 2027"
+        },
+        {
+          "title": "매파적인 Fed에도 불구하고 일본 엔화가 2027년에 반등할 수 있는 이유",
+          "source": "South China Morning Post",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjJHR3F0VFBLZ2ljNkhlV3B3Q0xyTVl1bVBjWnRsbFI2clZYdHpBSWRHTW9CSFhGa1dmQ3hyeDI4a1lnZmVqUzBPakNub3kwLTBqLXg5bHpoVXdIYVpMaTJYU3gxRHlmLUl1VzJ5clF2ZU1mN0pLaTNrVF9maUpqYVFsb1dqTHJiTFdLcHNqaDk4eS0zSlA0ME5OSnFCQms0Z0lIdThJREF6cU5fZFdfMVZudWFQRndkaHRsNVJqZ9IBvwFBVV95cUxOX3ZHU08xdktMZE5GNmd4YnlwcnY5ck41U2lldTg1VTFteThVaFY0VFYwSUM0YTZ6a0lxX0VBeFdKMGV0VXlSME4tY2FheVIwYkJhVEpqS0xGTkRKWFJFUFZXUUpJWHhGaGQweFVsd19XRzZZMXBrN3d4UXlJazdSRXlQVTFIR2pfT19JWTFMb3RiYTF1ZjJhNVA0TnJ3NXZlMFRFTDMzUGZ6cFhHWkdXUG9RUm4zbktSX3l0MVVTcw?oc=5",
+          "summary": "",
+          "published": "2027-01-01",
+          "lang": "en",
+          "translated": true,
+          "original_title": "Why Japan’s yen could stage a comeback in 2027 – despite a hawkish Fed"
         }
       ],
       "hr_trends": [
@@ -5378,8 +5378,8 @@
         "capital": "Prague",
         "population": "10.8백만 명",
         "gdp": "447.6십억 USD",
-        "inflation": "2.4% (2026.10)",
-        "unemployment": "5.0% (2026.10)",
+        "inflation": "2.4% (2026.11)",
+        "unemployment": "5.0% (2026.11)",
         "min_wage": "CZK 22,400 / 월급 (2026-07-01 시행)",
         "min_wage_note": "",
         "sites": [
@@ -5533,6 +5533,16 @@
               "published": "2026-12-23"
             },
             {
+              "title": "[K-원전의 힘] ① 기술 수입국서 수출국으로…한수원, 체코 원전·SMR로 '다음 50년' 연다",
+              "desc": "",
+              "source": "뉴스핌",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5veUF6X1dPbmFkdUpQZ0gxR2d6N1NpV3k0OFNvcl9WVEJwWEhDRnNVZDNVZHprWFkyaXVONFBSYk5OLTJHRlF6ampvTktyVjh0MEFQYlh2WEFsUklB?oc=5",
+              "lang": "ko",
+              "translated": false,
+              "original_title": "",
+              "published": "2027-01-01"
+            },
+            {
               "title": "체코 총리 Babis, EU에 새로운 탄소 거래 시스템의 첫 번째 경매 연기 요청",
               "desc": "",
               "source": "Reuters",
@@ -5541,16 +5551,6 @@
               "translated": true,
               "original_title": "Czech PM Babis asks EU to delay first auctions of new carbon trading system",
               "published": "2026-12-22"
-            },
-            {
-              "title": "체코, 산란계 케이지 금지령 1월 1일 발효",
-              "desc": "",
-              "source": "WATTPoultry.com",
-              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMGV0Z2UxdnpyM3ZpUV83REpGUzhCalB4Vk5QWV9UQWE2V3dLZlBSaFBIdFpBNkZkLTdRbU1sNmhldFNESnhyVVNYeVlJWUV2Q3E0Sm13MHdhMDFGczBDQ2JhUUV3WjB2SVEyTjVqM1NUOXRCSENZQ1R0ZDNDYU9IRjF3YzhkRHZjRk0wdmpNc2xJMVNXV0lOb1ZMWjVHVUlFcWVWazRrTFlnSC1SRWlPdnF3Q0ZheVFGWm1LRjIxb3MtcDRTR1E?oc=5",
-              "lang": "en",
-              "translated": true,
-              "original_title": "Czech Republic cage ban for laying hens takes effect Jan. 1",
-              "published": "2026-12-31"
             }
           ]
         }
@@ -5573,8 +5573,8 @@
         "capital": "Santiago",
         "population": "20.3백만 명",
         "gdp": "413.4십억 USD",
-        "inflation": "4.5% (2026.10)",
-        "unemployment": "10.0% (2026.10)",
+        "inflation": "4.8% (2026.11)",
+        "unemployment": "9.7% (2026.11)",
         "min_wage": {
           "display": "약 539,000페소 / 월",
           "note": "2025년 기준(참고치)"
@@ -5664,16 +5664,6 @@
           "tag_class": "bg-rose-100 text-rose-700",
           "items": [
             {
-              "title": "한국타이어 후원, WRC ‘칠레 랠리’ 개최...오트 타낙 막판 역전 우승 발판",
-              "desc": "",
-              "source": "다나와 자동차",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96Z1JpenJiZnUzT3J1RXNqcVhSLWN2ZEJtQTVuUi1FV1JpbHk2Y0d1WXVsV29CLXV1SXRmaEJlVmNPQVdjN3lUQ0RrUFhDWXRmaHhOcUN3OUM4UjAxV1ZRYUZEUm1FcUk3aExSVg?oc=5",
-              "lang": "ko",
-              "translated": false,
-              "original_title": "",
-              "published": "2026-12-30"
-            },
-            {
               "title": "현대차·기아, 칠레 한인회에 순찰용 전기차 아이오닉 5·EV5 기증",
               "desc": "",
               "source": "다나와 자동차",
@@ -5702,6 +5692,16 @@
               "translated": false,
               "original_title": "",
               "published": "2026-12-30"
+            },
+            {
+              "title": "세바로지스틱스, 칠레에서 3개 기업 인수...완성차 물류 강화",
+              "desc": "",
+              "source": "쉬핑뉴스넷",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uZmc4dEdRNmtJbEhjV0JIaXBSeHc2MnY4OVVKeTFkZF94Yzc2a2dUSDVEWlFOdm5RMVNDNWRtNEF0b0ZtSDNZVEJjYlhWckZ1YnpTRVlpZVNJXzMtSUhmM0RXYV8wRE4xTzRtUEJUSm1xUFk?oc=5",
+              "lang": "ko",
+              "translated": false,
+              "original_title": "",
+              "published": "2026-12-23"
             }
           ]
         },
@@ -5741,14 +5741,14 @@
               "published": "2026-12-31"
             },
             {
-              "title": "세바로지스틱스, 칠레에서 3개 기업 인수...완성차 물류 강화",
+              "title": "칠레 구리 생산 23년래 최저...공급부족에 AI데이터센터·전력망 구축 비용 증가 우려↑",
               "desc": "",
-              "source": "쉬핑뉴스넷",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uZmc4dEdRNmtJbEhjV0JIaXBSeHc2MnY4OVVKeTFkZF94Yzc2a2dUSDVEWlFOdm5RMVNDNWRtNEF0b0ZtSDNZVEJjYlhWckZ1YnpTRVlpZVNJXzMtSUhmM0RXYV8wRE4xTzRtUEJUSm1xUFk?oc=5",
+              "source": "생생비즈플러스",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tLVBjOU9sNnZMeTVoZHZhc0dfOTRHSmt1eG1YN3BZeURuR3dLVFg3dGNOTjhCYjVHS0pKMEQyXzRBaVBsbmhpWDRPckpZY1daUzcxejFaOUpiYWpTd1IzUTU3QnRtLTBQRlNiRg?oc=5",
               "lang": "ko",
               "translated": false,
               "original_title": "",
-              "published": "2026-12-23"
+              "published": "2026-12-31"
             }
           ]
         }
@@ -5771,7 +5771,7 @@
         "capital": "Astana",
         "population": "20.8백만 명",
         "gdp": "433.4십억 USD",
-        "inflation": "9.2% (2026.10)",
+        "inflation": "9.2% (2026.11)",
         "unemployment": "4.5% (2026 Q3)",
         "min_wage": {
           "display": "약 85,000텐게 / 월",
@@ -5939,14 +5939,14 @@
               "published": "2026-12-31"
             },
             {
-              "title": "EAEU 내 무역은 2026년에 10% 증가할 것으로 예상된다고 Tokayev는 말했습니다.",
+              "title": "뉴스 다이제스트: 카자흐스탄의 무역, 에너지 및 국제 파트너십에 관한 외국 언론",
               "desc": "",
               "source": "The Astana Times",
-              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdHRaQTcxOTdzY2Q1MUZNZk9PNEQ0MUV1VS04UEUyMFlRR05MaUxhQjZLYmJTbm4zOGtEdi1OdndRQk93VGZkQWotRjFCXzdVSVpFNk1JTkVFWTRuTHo0cnRZX0dNcm5Ba25VNThod2RYbXUzd1FBek1JakE1NzdNTl9KS3o3alpLOFhMTk1LR0xOZ0wx?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmJjekFzTEIxd2Y3bzdEYk56ZXVfY0U4MTlZbkdFT2UxZS1MY0VBX08zOUpON2RzeHBZNmw1SmdKVVpiSk50QlNrX2JhVDctN3l3dW9PZ004S3NiYlh6ZmhqTUxoa3ZoMmpUNWRKTEhpakRGTUVxQ19rb2pEekZjS2RBLU9wNWU4SUVBWGc2RU5JS2VrZlpHV2hidHFYTWpRRFcwV3pHT3VabGN2Tmt5SnZmbXQwZVZC?oc=5",
               "lang": "en",
               "translated": true,
-              "original_title": "Intra-EAEU Trade Expected to Grow 10% in 2026, Says Tokayev",
-              "published": "2026-12-23"
+              "original_title": "News Digest: Foreign Media on Kazakhstan’s Trade, Energy and International Partnerships",
+              "published": "2026-12-25"
             }
           ]
         }
@@ -5969,8 +5969,8 @@
         "capital": "Ottawa",
         "population": "41.4백만 명",
         "gdp": "2,625.5십억 USD",
-        "inflation": "3.1% (2026.10)",
-        "unemployment": "6.7% (2026.10)",
+        "inflation": "2.4% (2026.11)",
+        "unemployment": "6.4% (2026.11)",
         "min_wage": {
           "display": "약 CAD 17.75 / 시간",
           "note": "연방부문 기준, 주(州)별로 상이"
@@ -6033,16 +6033,6 @@
           "original_title": "Trump raises US auto tariffs on Canada in trade war escalation"
         },
         {
-          "title": "미국이 캐나다산 자동차와 자동차 부품에 대한 관세를 35%로 인상했다.",
-          "source": "NPR",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmYzRm96R1V1QmpJaEQ1ZlNxSTJlbUhueEdtVjdQRS01cnZMaE9JYW9WY3UyWmJfZGkwcWo3LWtWX0JyLWFKNktmOGt4LU02SnZfWG9KNmVZSXBfYWVJa2RwdURFa1JLSTh4RFVrQ1JVQjctYWEwVmw5czdGQ3RwYWl6bmQ?oc=5",
-          "summary": "",
-          "published": "2027-01-01",
-          "lang": "en",
-          "translated": true,
-          "original_title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%"
-        },
-        {
           "title": "미국, 캐나다 자동차 관세 25%에서 35%로 인상",
           "source": "Al Jazeera",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONnhCZkFuaFE1M3BsT3dXRXpYdmE4N3BHZ0gtbklQbTdTb0UzOGo1VE1LeEs0bDA1TFl4V0dubXNwRXk5eDhLbjNFYmtienpHdF83SXYzaE9saDB5Nmp0NWQ4VEdiYmk0aEhqVjFvQXBZYWcxMHd5NFN0ZDUzaWFOcUNJZ3o2MnFjT1k5WXBjaUpuYmQyYW5RM3dnSV9idw?oc=5",
@@ -6051,6 +6041,16 @@
           "lang": "en",
           "translated": true,
           "original_title": "US raises tariffs on Canadian autos from 25 to 35 percent"
+        },
+        {
+          "title": "트럼프, 캐나다에 대한 자동차 관세 인상 계획, 무역전쟁 격화",
+          "source": "Axios",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
+          "summary": "",
+          "published": "2027-01-01",
+          "lang": "en",
+          "translated": true,
+          "original_title": "Trump plans higher auto tariffs on Canada, escalating trade war"
         }
       ],
       "hr_trends": [
@@ -6167,8 +6167,8 @@
         "capital": "Bogotá",
         "population": "53.7백만 명",
         "gdp": "634.7십억 USD",
-        "inflation": "6.3% (2026.10)",
-        "unemployment": "8.4% (2026.10)",
+        "inflation": "6.6% (2026.11)",
+        "unemployment": "8.2% (2026.11)",
         "min_wage": {
           "display": "1,423,500페소 / 월",
           "note": "2025년 기준"
@@ -6366,7 +6366,7 @@
         "population": "3.9백만 명",
         "gdp": "122.2십억 USD",
         "inflation": "4.0% (2026.11)",
-        "unemployment": "3.6% (2026.10)",
+        "unemployment": "3.9% (2026.11)",
         "min_wage": "EUR 1,050 / 월급 (2026-07-01 시행)",
         "min_wage_note": "",
         "sites": [
@@ -6416,6 +6416,16 @@
       },
       "headlines": [
         {
+          "title": "크로아티아 - 경제, 관광, 농업",
+          "source": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYcUtTTzBiQ01laXp2UnFZN2RhTWtRcjcxZVRXSnF3ckhKME5ZWkpxSnRoeTBQNEVJUGotVG9peWRhMS1aOTk1MFZfQXdxQUVTem0tbjRJbmZFUmQ2?oc=5",
+          "summary": "",
+          "published": "2026-12-29",
+          "lang": "en",
+          "translated": true,
+          "original_title": "Croatia - Economy, Tourism, Agriculture"
+        },
+        {
           "title": "크로아티아의 11월 산업 생산량은 전년 동기 대비 12% 증가했습니다.",
           "source": "SeeNews",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSVBNNi1JbldRbFRIbF9hQnh2RXI1Wm4tci1hcTF1V1N2Yl82aFA2R2lpRXRiOFNIMFNTdjdfRVpzYU5OaUJCNWkzUlIxTWJBRGFWV0ZlRjZzZHFwRkxrVmE2N3NCNC1MVmwyRUpiMVJuTzlKYTdDeFFBWExtOUtRS1Z1VlE1NnRjeXJV?oc=5",
@@ -6424,16 +6434,6 @@
           "lang": "en",
           "translated": true,
           "original_title": "Croatia's industrial output up 12% y/y in Nov"
-        },
-        {
-          "title": "크로아티아 - 슬라브족, 가톨릭, 아드리아해",
-          "source": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4MlJjc29hTHZCWDBlXzRVbUZTMVdYN29nRzhwaU14enk5dEtpaG9XSVp0N3RUNDZPUk1MR2loeFA2NmUtN3hDbEo2aU5uMEJrVEZRY0E4TzJuSjQ?oc=5",
-          "summary": "",
-          "published": "2026-12-29",
-          "lang": "en",
-          "translated": true,
-          "original_title": "Croatia - Slavic, Catholic, Adriatic"
         },
         {
           "title": "크로아티아 경제, 2025년 1분기에 17분기 연속 성장",
@@ -6471,6 +6471,16 @@
               "translated": true,
               "original_title": "The end of the Nevera: The record-breaking Croatian electric hypercar bows out",
               "published": "2026-12-18"
+            },
+            {
+              "title": "크로아티아, 초과 기업 이윤에 대해 50% 세금 도입",
+              "desc": "",
+              "source": "CEO Magazyn",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RTkZrRlFTOXN2aWM2V0M3UEhLVWl5cERxMWh3N1F0QThuRzRwVGlNaGhORXJtQzVvVXpDQ3lQQmNTay1DZ2J4NnhZYlE5MEJVeGFPNTh6dGNwdWtRdUJ6QjZXUQ?oc=5",
+              "lang": "en",
+              "translated": true,
+              "original_title": "Croatia introduces 50% tax on excess corporate profit margins",
+              "published": "2026-12-27"
             },
             {
               "title": "크로아티아에서 차량이 통제력을 잃고 알바니아인을 포함한 4명이 부상을 입었습니다.",
@@ -6550,8 +6560,8 @@
         "capital": "Bangkok",
         "population": "71.5백만 명",
         "gdp": "598.1십억 USD",
-        "inflation": "3.9% (2026.10)",
-        "unemployment": "1.0% (2026 Q1)",
+        "inflation": "3.1% (2026.11)",
+        "unemployment": "1.0% (2026 Q2)",
         "min_wage": {
           "display": "1일 400바트",
           "note": "2025년 기준, 지역별 상이"
@@ -6604,14 +6614,14 @@
       },
       "headlines": [
         {
-          "title": "태국, 2026년 가짜 뉴스 메시지 4,400만 개 차단하고 2027년 AI 위협 경고",
+          "title": "NESDC는 2027년 태국 성장에 무역 전쟁, AI 칩 및 사이버 위험을 표시했습니다.",
           "source": "Nation Thailand",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Cc1V0N3NjYng4bHpGbFRFanN6MUNEOHhMYzZPYmtsa0VsSkpwZEMwRHN0MEtiTUlBSGtXb0F4YWxkX25xZk9NbWw2bVVBYS1NWXp6ZkNZY09Da0U2QW9Pa1B3?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iNVgxT1B2STYzZVlxQ3lvTzNHZV9KcUM5dXJXdVlqWkxXaFlHdTFTaXdELVBJZFRzVjVwc1c2UEJpZmRXNnprZnVlWXFBeW1qMDd6ZXZUX2FzWUM3SDkxUngzcUItU0k?oc=5",
           "summary": "",
           "published": "2027-01-01",
           "lang": "en",
           "translated": true,
-          "original_title": "Thailand Screens 44m Messages for Fake News in 2026, Warns of 2027 AI Threats"
+          "original_title": "NESDC flags trade war, AI Chips and cyber risks to Thai growth in 2027"
         },
         {
           "title": "Krungsri Research가 2027년에 2.5%의 GDP 확장을 예상함에 따라 태국은 투자 주도 성장 사이클에 진입했습니다.",
@@ -6651,14 +6661,14 @@
               "published": "2026-12-30"
             },
             {
-              "title": "[NNA] 창청자동차, 내년 태국에 고급 PHV SUV 2종 출시",
+              "title": "태국, 최대 8만 대 노후 상용차 전기차 전환 추진",
               "desc": "",
-              "source": "아주경제",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nQkVGc0cwMHdrd1dzVE1wQXVGZ0YzMWt2YXRkbnBDYTF6eEk0aE5KaDVOZm9jb1pBU2pfUFBZdW1ZSXhtTHhDVjA1NGgtMm1mVnpiWU9HSFlEQQ?oc=5",
+              "source": "다나와 자동차",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13LXZIbVFTbDlEOUJsWmpFWHRnYWFPeTZNMmYxSHhuNENnNVI1YmZlcDBCc2FldDdOX3ZoOG5jdnJ2MThPeWNNeFQySFYwNmdiWGlaZHJBbzJCUGdscXc?oc=5",
               "lang": "ko",
               "translated": false,
               "original_title": "",
-              "published": "2026-12-18"
+              "published": "2026-12-31"
             },
             {
               "title": "닛산, 태국에 신 공장 건설",
@@ -6674,11 +6684,11 @@
               "title": "현대차, 태국서 아이오닉 5 N 라인 현지 조립 돌입…가격 15% 인하",
               "desc": "",
               "source": "다나와 자동차",
-              "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZzFQZEs5UHZ0WjFPZWExcUozUUxWdXJ5QWdNTzF1TE9lSERHbDBwQW0tTG9CUHp5Ykk5WWZvdG5XdktyelhHNlZ2c1lULU5NZ3lVSzVEcXFTMFY5QXFmNVVkcE9CSEJvYU90VVdKdmlKRWdxMDc1Z2NURFo3QTBVZWNzNWM2clE2R0kyM3Fhd2pRTTdYNWVrNDV6WTdqQXNiT0pFUFhKWHpfUmFmZlBOa1VKUklld3RmdnktekdyUi1mWXRUTXU0a1dfYUdxY3FIS1FENGRiN3ZvYXM0WXd2M2VWSmV6U0hPZHFGc3k3V3RnUQ?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MVjJwLVcxQTc2ZGVBTnN5b3hXbEpLQXhHcnR2d1lzNW1LcWhWR3RCUklQOWdXck5VRHQtNHluOTBlcExmSmk2a1BRLXowS2R3Nk1xbF9NTWw0MmRwTnc?oc=5",
               "lang": "ko",
               "translated": false,
               "original_title": "",
-              "published": "2026-12-24"
+              "published": "2026-12-31"
             }
           ]
         },
@@ -6748,8 +6758,8 @@
         "capital": "Ankara",
         "population": "86.7백만 명",
         "gdp": "1,950.8십억 USD",
-        "inflation": "29.8% (2026.10)",
-        "unemployment": "8.3% (2026.10)",
+        "inflation": "30.1% (2026.11)",
+        "unemployment": "9.3% (2026.11)",
         "min_wage": "TRY 33,030 / 월급 (2026-07-01 시행)",
         "min_wage_note": "",
         "sites": [
@@ -6943,7 +6953,7 @@
         "capital": "Panama City",
         "population": "4.7백만 명",
         "gdp": "102.7십억 USD",
-        "inflation": "3.3% (2026.09)",
+        "inflation": "2.8% (2026.10)",
         "unemployment": "7.4%",
         "min_wage": {
           "display": "업종별 상이",
@@ -7121,8 +7131,8 @@
         "capital": "Warsaw",
         "population": "36.3백만 명",
         "gdp": "1,206.5십억 USD",
-        "inflation": "3.1% (2026.11)",
-        "unemployment": "5.8% (2026.10)",
+        "inflation": "3.2% (2026.12)",
+        "unemployment": "5.8% (2026.11)",
         "min_wage": "PLN 4,806 / 월급 (2026-07-01 시행)",
         "min_wage_note": "",
         "sites": [
@@ -7316,7 +7326,7 @@
         "capital": "Paris",
         "population": "69.3백만 명",
         "gdp": "3,649.0십억 USD",
-        "inflation": "2.9% (2026.11)",
+        "inflation": "2.8% (2026.11)",
         "unemployment": "8.2% (2026 Q3)",
         "min_wage": "EUR 1,867 / 월급 (2026-07-01 시행)",
         "min_wage_note": "",
@@ -7512,7 +7522,7 @@
         "population": "28.4백만 명",
         "gdp": "2,217.4십억 USD",
         "inflation": "4.9% (2026.10)",
-        "unemployment": "4.9% (2026.10)",
+        "unemployment": "4.8% (2026.11)",
         "min_wage": {
           "display": "A$26.44 / 시간",
           "note": "2025~26년 기준"
